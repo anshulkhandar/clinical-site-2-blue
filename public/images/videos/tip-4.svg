@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" fill="none">
+  <defs><linearGradient id="g4" x1="0" y1="0" x2="360" y2="640" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#23167a"/><stop offset="100%" stop-color="#090044"/></linearGradient></defs>
+  <rect width="360" height="640" fill="url(#g4)"/>
+  <circle cx="90" cy="480" r="100" fill="#ec7438" fill-opacity="0.16"/>
+  <rect x="60" y="190" width="240" height="170" rx="18" fill="#ffffff" fill-opacity="0.09" stroke="#ffffff" stroke-opacity="0.22"/>
+  <circle cx="180" cy="275" r="42" fill="#ec7438" fill-opacity="0.22" stroke="#ec7438" stroke-width="5"/>
+  <text x="180" y="284" text-anchor="middle" fill="#ffffff" font-family="Georgia, serif" font-size="24" font-weight="700">D3</text>
+  <text x="40" y="90" fill="#ec7438" font-family="sans-serif" font-size="13" font-weight="700" letter-spacing="2">NUTRITION</text>
+  <text x="40" y="430" fill="#ffffff" font-family="Georgia, serif" font-size="26" font-weight="600">Vitamin D &amp; B12</text>
+  <text x="40" y="464" fill="#ffffff" font-family="Georgia, serif" font-size="26" font-weight="600">Fatigue Clues</text>
+  <text x="40" y="498" fill="#ecebfa" font-family="sans-serif" font-size="14">Dr. Aarav Mehta · 01:08</text>
+</svg>
+

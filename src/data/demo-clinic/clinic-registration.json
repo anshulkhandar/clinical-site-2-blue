@@ -1,0 +1,13 @@
+{
+  "demoMode": true,
+  "clinicName": "Mehta Internal Medicine Clinic",
+  "registrationNumber": "MH/PUN/DEMO/2026-0418",
+  "registrationAuthority": "Pune Municipal Corporation Health Authority (Demo Placeholder)",
+  "issueDate": "2026-01-15",
+  "validThrough": "2029-12-31",
+  "address": "Suite 204, Emerald Plaza, Baner High Street Road, Baner, Pune, Maharashtra 411045",
+  "certificateTitle": "Clinic Establishment Registration Certificate (DEMO)",
+  "certificateImage": "/images/credentials/clinic-registration-cert.svg",
+  "notes": "DEMO DATA: Sample clinical establishment registration certificate placeholder. Replace with your verified statutory clinic registration details and scanned document."
+}
+

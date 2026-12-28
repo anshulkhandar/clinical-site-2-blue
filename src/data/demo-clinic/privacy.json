@@ -1,0 +1,25 @@
+{
+  "demoMode": true,
+  "lastUpdated": "2026-12-28",
+  "title": "Privacy Policy (Template Placeholder)",
+  "intro": "This Privacy Policy template describes responsible data-handling practices for Mehta Internal Medicine Clinic (fictional demonstration website). Clinics adopting this template must review and customise this policy with their legal counsel before going live.",
+  "sections": [
+    {
+      "heading": "1. Information Collected Through This Website",
+      "body": "This demonstration website does not run an external database or store patient medical records on web servers. When you use the appointment request builder or contact form, the details you enter (such as name, phone number, preferred clinic, and requested date) are formatted locally in your browser to open a prefilled WhatsApp message directly with the clinic's designated WhatsApp number."
+    },
+    {
+      "heading": "2. WhatsApp & Teleconsultation Communication",
+      "body": "Enquiries initiated via WhatsApp are governed by WhatsApp's platform privacy and encryption policies. Please avoid sharing sensitive diagnostic documents or emergency symptoms over unscheduled chat before confirming with the clinic desk."
+    },
+    {
+      "heading": "3. Cookies & Analytics",
+      "body": "This template does not load invasive third-party advertising trackers by default. Essential browser storage may only remember temporary UI preferences such as your selected pricing language."
+    },
+    {
+      "heading": "4. Contact for Privacy Questions",
+      "body": "For questions regarding clinic records or privacy practices, contact the clinic administration desk via the phone number or email listed on the Contact page."
+    }
+  ]
+}
+

@@ -1,0 +1,29 @@
+{
+  "demoMode": true,
+  "lastUpdated": "2026-12-28",
+  "title": "Medical Disclaimer",
+  "intro": "Please read this medical information disclaimer carefully before using educational resources or communication links on this website.",
+  "sections": [
+    {
+      "heading": "1. Educational Purpose Only",
+      "body": "All condition guides, health articles, and short health tip summaries on this website are provided solely for general patient education and informational awareness. They do not constitute medical diagnosis, clinical advice, or a prescription."
+    },
+    {
+      "heading": "2. Not a Substitute for Personal Medical Consultation",
+      "body": "Website content cannot replace an in-person or formally scheduled medical examination by a qualified physician. Treatment decisions always depend on your individual medical history, physical examination, and diagnostic findings."
+    },
+    {
+      "heading": "3. Social Media & Short Health Videos",
+      "body": "Short educational videos and social media health summaries are general in nature and may not apply to every patient's condition, age, or medication profile."
+    },
+    {
+      "heading": "4. WhatsApp Enquiry & Doctor–Patient Relationship",
+      "body": "Sending an appointment request or general message via WhatsApp does not by itself establish a formal doctor–patient relationship or confirm a medical consultation until an appointment is scheduled and conducted."
+    },
+    {
+      "heading": "5. Medical Emergencies",
+      "body": "Do not use WhatsApp, website forms, or email for urgent or life-threatening emergencies. If you experience chest pain, sudden shortness of breath, severe bleeding, sudden weakness, slurred speech, or loss of consciousness, call emergency services (108 / 112 in India) or proceed immediately to the nearest hospital emergency department."
+    }
+  ]
+}
+

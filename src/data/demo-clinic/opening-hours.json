@@ -1,0 +1,44 @@
+{
+  "timezone": "Asia/Kolkata",
+  "sundayNote": "Sundays & public holidays: Urgent consultations by prior WhatsApp confirmation only.",
+  "locations": [
+    {
+      "locationId": "baner-main",
+      "locationName": "Mehta Internal Medicine Clinic (Baner)",
+      "timezone": "Asia/Kolkata",
+      "schedule": {
+        "mon": [{ "open": "10:00", "close": "13:00" }, { "open": "17:30", "close": "20:30" }],
+        "tue": [{ "open": "10:00", "close": "13:00" }, { "open": "17:30", "close": "20:30" }],
+        "wed": [{ "open": "10:00", "close": "13:00" }, { "open": "17:30", "close": "20:30" }],
+        "thu": [{ "open": "10:00", "close": "13:00" }, { "open": "17:30", "close": "20:30" }],
+        "fri": [{ "open": "10:00", "close": "13:00" }, { "open": "17:30", "close": "20:30" }],
+        "sat": [{ "open": "10:00", "close": "13:00" }, { "open": "17:30", "close": "20:00" }],
+        "sun": []
+      },
+      "holidayOverrides": [
+        { "date": "2026-01-26", "label": "Republic Day", "closed": true },
+        { "date": "2026-08-15", "label": "Independence Day", "closed": true },
+        { "date": "2026-10-02", "label": "Gandhi Jayanti", "closed": true }
+      ]
+    },
+    {
+      "locationId": "aundh-visiting",
+      "locationName": "Aundh Diagnostics & Polyclinic",
+      "timezone": "Asia/Kolkata",
+      "schedule": {
+        "mon": [{ "open": "14:00", "close": "16:30" }],
+        "tue": [{ "open": "14:00", "close": "16:30" }],
+        "wed": [{ "open": "14:00", "close": "16:30" }],
+        "thu": [{ "open": "14:00", "close": "16:30" }],
+        "fri": [{ "open": "14:00", "close": "16:30" }],
+        "sat": [{ "open": "14:00", "close": "16:00" }],
+        "sun": []
+      },
+      "holidayOverrides": [
+        { "date": "2026-01-26", "label": "Republic Day", "closed": true },
+        { "date": "2026-08-15", "label": "Independence Day", "closed": true }
+      ]
+    }
+  ]
+}
+

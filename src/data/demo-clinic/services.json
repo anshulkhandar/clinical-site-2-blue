@@ -1,0 +1,21 @@
+{
+  "demoMode": true,
+  "eyebrow": "WHAT WE OFFER",
+  "title": "Consultation Services & Fees",
+  "subtitle": "Transparent consultation fees for in-person OPD visits, online video reviews, and selective home assessments — plus our complete multilingual clinic rate list.",
+  "policies": [
+    {
+      "title": "Appointment Confirmation",
+      "description": "WhatsApp requests are confirmed by the reception desk with exact slot timings. Walk-ins are accommodated based on OPD queue."
+    },
+    {
+      "title": "Follow-up Window",
+      "description": "In-clinic visits include one complimentary report review within 7 days for the same clinical issue."
+    },
+    {
+      "title": "Transparent Rate Card",
+      "description": "Ordinary charges for principal services, clinic facilities, minor procedures, and investigations are published openly in English, Marathi, and Hindi."
+    }
+  ]
+}
+

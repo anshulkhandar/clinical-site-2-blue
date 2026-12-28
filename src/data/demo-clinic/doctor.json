@@ -1,0 +1,82 @@
+{
+  "demoMode": true,
+  "fullName": "Dr. Aarav Mehta",
+  "shortName": "Dr. Aarav Mehta",
+  "qualifications": "MBBS, MD (Internal Medicine)",
+  "speciality": "Internal Medicine & General Physician in Pune",
+  "subheadline": "Internal Medicine Specialist in Baner, Pune",
+  "heroEyebrow": "CONSULTANT PHYSICIAN · BANER & AUNDH, PUNE",
+  "heroDescription": "Unhurried, evidence-based medical care for adults — diabetes, blood pressure, thyroid disorders, seasonal fevers, and preventive health check-ups — explained clearly without jargon.",
+  "photograph": "/images/doctors/dr-aarav-mehta.svg",
+  "aboutPhotograph": "/images/clinic/consultation-room.svg",
+  "experienceYears": "11+ Years (Demo)",
+  "registrationNumber": "MMC/DEMO/2018/09421",
+  "medicalCouncil": "Maharashtra Medical Council (Demo Placeholder)",
+  "hospitalAssociations": [
+    "Baner Diagnostics & Polyclinic (Visiting Consultant — Demo)",
+    "Aundh Multispeciality Care Centre (Visiting Physician — Demo)"
+  ],
+  "areasOfExpertise": [
+    "Type 2 Diabetes & Metabolic Health",
+    "Hypertension & Cardiovascular Risk Management",
+    "Thyroid & Endocrine Disorders",
+    "Acute Fevers, Respiratory & Viral Illnesses",
+    "Preventive Adult Check-ups & Geriatric Care"
+  ],
+  "biographyParagraphs": [
+    "Dr. Aarav Mehta (fictional demonstration profile) is a Consultant Internal Medicine Physician practising in Baner and Aundh, Pune. After completing his MBBS and MD in Internal Medicine, he trained extensively in managing complex adult medical conditions across outpatient and inpatient hospital settings.",
+    "His practice focuses on taking sufficient time during each consultation to review prior reports, understand everyday lifestyle context, and build practical, evidence-based treatment plans that patients and families can follow comfortably.",
+    "Whether evaluating a persistent fever, fine-tuning diabetes and blood pressure medications, or coordinating preventive health screening, Dr. Mehta emphasises transparent communication and clear written guidance."
+  ],
+  "education": [
+    {
+      "degree": "MD (Internal Medicine)",
+      "institution": "B.J. Government Medical College & Sassoon Hospital, Pune (Demo Entry)",
+      "year": "2018"
+    },
+    {
+      "degree": "MBBS",
+      "institution": "Seth G.S. Medical College, Mumbai (Demo Entry)",
+      "year": "2014"
+    }
+  ],
+  "training": [
+    "Senior Residency in General Medicine & Acute Care (2018–2020 · Demo)",
+    "Certificate Course in Evidence-Based Diabetes Management (Demo)"
+  ],
+  "approachPoints": [
+    "20–30 minute unhurried outpatient consultations",
+    "Only clinically necessary blood tests and investigations",
+    "Clear explanation of prescriptions and follow-up milestones",
+    "Coordinated adult and senior citizen chronic care"
+  ],
+  "quickStats": [
+    { "value": "MD", "label": "Internal Medicine, MBBS" },
+    { "value": "2", "label": "Clinics — Baner & Aundh" },
+    { "value": "11+ yrs", "label": "Clinical Experience (Demo)" },
+    { "value": "3", "label": "Modes — Clinic, Video, Home" }
+  ],
+  "heroFacts": [
+    {
+      "label": "QUALIFICATIONS",
+      "value": "MBBS, MD (Internal Medicine)",
+      "subvalue": "Reg: MMC/DEMO/2018/09421"
+    },
+    {
+      "label": "CLINICS",
+      "value": "Mehta Clinic, Baner",
+      "subvalue": "Aundh Polyclinic, Pune"
+    },
+    {
+      "label": "OPD HOURS",
+      "value": "Baner: 10 am–1 pm & 5:30–8:30 pm",
+      "subvalue": "Aundh: 2–4:30 pm · Mon–Sat"
+    },
+    {
+      "label": "CONSULTATION",
+      "value": "₹700 in-clinic (Demo)",
+      "subvalue": "₹1,000 online video"
+    }
+  ]
+}
+

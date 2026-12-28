@@ -1,0 +1,34 @@
+{
+  "demoMode": true,
+  "locations": [
+    {
+      "id": "baner-main",
+      "label": "MAIN CLINIC (DEMO)",
+      "name": "Mehta Internal Medicine Clinic",
+      "shortName": "Mehta Clinic, Baner",
+      "address": "Suite 204, Emerald Plaza, High Street Road, Baner",
+      "landmark": "Near Balewadi High Street Crossing",
+      "cityPin": "Pune, Maharashtra 411045",
+      "opdDaysSummary": "Mon – Sat · Sunday by appointment",
+      "hoursSummary": "10:00 am – 1:00 pm & 5:30 pm – 8:30 pm",
+      "phone": "+91 20 0000 1234",
+      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Baner+High+Street+Pune+Maharashtra+411045",
+      "mapEmbedUrl": "https://maps.google.com/maps?q=Baner%20High%20Street%20Pune%20411045&t=&z=14&ie=UTF8&iwloc=&output=embed"
+    },
+    {
+      "id": "aundh-visiting",
+      "label": "VISITING CONSULTANT (DEMO)",
+      "name": "Aundh Diagnostics & Polyclinic",
+      "shortName": "Aundh Polyclinic, Pune",
+      "address": "1st Floor, Parihar Square, ITI Road, Aundh",
+      "landmark": "Opposite Parihar Chowk Garden",
+      "cityPin": "Pune, Maharashtra 411007",
+      "opdDaysSummary": "Mon – Sat · Afternoon OPD",
+      "hoursSummary": "2:00 pm – 4:30 pm",
+      "phone": "+91 20 0000 5678",
+      "directionsUrl": "https://www.google.com/maps/search/?api=1&query=ITI+Road+Aundh+Pune+Maharashtra+411007",
+      "mapEmbedUrl": "https://maps.google.com/maps?q=ITI%20Road%20Aundh%20Pune%20411007&t=&z=14&ie=UTF8&iwloc=&output=embed"
+    }
+  ]
+}
+

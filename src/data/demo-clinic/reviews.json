@@ -1,0 +1,58 @@
+{
+  "demoMode": true,
+  "summaryRating": "4.9",
+  "summaryLabel": "SAMPLE · Demo Patient Stories (Fictional Template Data)",
+  "reviews": [
+    {
+      "id": "rev-1",
+      "initials": "RK",
+      "patientName": "Rohan Kulkarni",
+      "source": "SAMPLE · Demo Review",
+      "date": "Nov 2026",
+      "rating": 5,
+      "text": "Dr. Mehta took nearly twenty-five minutes to review my father's blood pressure logs and simplified his evening medicines. Having the exact fee structure printed upfront made the whole visit reassuring.",
+      "isSample": true
+    },
+    {
+      "id": "rev-2",
+      "initials": "SP",
+      "patientName": "Sneha Patwardhan",
+      "source": "SAMPLE · Demo Review",
+      "date": "Oct 2026",
+      "rating": 5,
+      "text": "Booked an online video follow-up for my thyroid report while travelling. Dr. Aarav explained why we should wait before changing the dose and shared a clear digital prescription within minutes.",
+      "isSample": true
+    },
+    {
+      "id": "rev-3",
+      "initials": "AM",
+      "patientName": "Aniruddha More",
+      "source": "SAMPLE · Demo Review",
+      "date": "Oct 2026",
+      "rating": 5,
+      "text": "Visited the Baner clinic for prolonged fever and fatigue. Instead of ordering unnecessary panels, he explained which blood test was actually needed and followed up on recovery milestones.",
+      "isSample": true
+    },
+    {
+      "id": "rev-4",
+      "initials": "ND",
+      "patientName": "Nandini Deshpande",
+      "source": "SAMPLE · Demo Review",
+      "date": "Sep 2026",
+      "rating": 5,
+      "text": "Very calm, organised outpatient setup at Aundh Polyclinic. WhatsApp appointment confirmation was quick and the consultation started right on schedule.",
+      "isSample": true
+    },
+    {
+      "id": "rev-5",
+      "initials": "VG",
+      "patientName": "Vikram Gokhale",
+      "source": "SAMPLE · Demo Review",
+      "date": "Aug 2026",
+      "rating": 5,
+      "text": "Appreciated the thorough medication audit for my mother's diabetes and arthritis tablets. Everything was written in plain language that our family could easily follow.",
+      "isSample": true
+    }
+  ]
+}
+

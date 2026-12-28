@@ -1,0 +1,15 @@
+{
+  "items": [
+    { "label": "About", "href": "/about" },
+    { "label": "Services", "href": "/services" },
+    { "label": "Conditions", "href": "/conditions" },
+    { "label": "Consultation Fees", "href": "/#consultations" },
+    { "label": "Rate List", "href": "/pricing" },
+    { "label": "Doctor Credentials", "href": "/#credentials" },
+    { "label": "Health Articles", "href": "/articles" },
+    { "label": "Contact", "href": "/contact" }
+  ],
+  "bookCtaLabel": "Book Appointment",
+  "whatsappCtaLabel": "WhatsApp"
+}
+

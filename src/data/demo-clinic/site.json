@@ -1,0 +1,37 @@
+{
+  "demoMode": true,
+  "demoNotice": "DEMO DATA: Fictional clinic profile (Dr. Aarav Mehta – Internal Medicine, Pune) for template demonstration. Replace JSON files before live clinical deployment.",
+  "siteName": "Dr. Aarav Mehta",
+  "clinicName": "Mehta Internal Medicine Clinic",
+  "shortInitials": "AM",
+  "tagline": "MD · Internal Medicine",
+  "description": "Evidence-based internal medicine, chronic condition management, and unhurried adult primary care in Baner & Aundh, Pune.",
+  "logo": "/icons/clinic-logo.svg",
+  "timezone": "Asia/Kolkata",
+  "siteUrl": "https://demo-internal-medicine.example.com",
+  "whatsapp": {
+    "countryCode": "91",
+    "number": "9561028609",
+    "display": "+91 95610 28609",
+    "defaultMessage": "Hello, I would like to request a consultation at Mehta Internal Medicine Clinic. Please let me know the available options."
+  },
+  "contactPhone": "+91 20 0000 1234",
+  "email": "appointments@mehtaclinic-demo.example.com",
+  "primaryLocationShort": "Baner & Aundh, Pune",
+  "enabledSections": {
+    "hero": true,
+    "quickFacts": true,
+    "doctorQuote": true,
+    "aboutDoctor": true,
+    "conditions": true,
+    "consultations": true,
+    "pricing": true,
+    "reviews": true,
+    "healthTips": true,
+    "locations": true,
+    "credentials": true,
+    "faqs": true,
+    "finalCta": true
+  }
+}
+

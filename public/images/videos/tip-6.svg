@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" fill="none">
+  <defs><linearGradient id="g6" x1="0" y1="0" x2="360" y2="640" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#190e6e"/><stop offset="100%" stop-color="#090044"/></linearGradient></defs>
+  <rect width="360" height="640" fill="url(#g6)"/>
+  <circle cx="70" cy="200" r="85" fill="#ec7438" fill-opacity="0.16"/>
+  <rect x="60" y="190" width="240" height="170" rx="18" fill="#ffffff" fill-opacity="0.09" stroke="#ffffff" stroke-opacity="0.22"/>
+  <path d="M135 280L165 310L225 245" stroke="#ec7438" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="40" y="90" fill="#ec7438" font-family="sans-serif" font-size="13" font-weight="700" letter-spacing="2">PREVENTIVE CARE</text>
+  <text x="40" y="430" fill="#ffffff" font-family="Georgia, serif" font-size="26" font-weight="600">Annual Check-ups</text>
+  <text x="40" y="464" fill="#ffffff" font-family="Georgia, serif" font-size="26" font-weight="600">After Age 30</text>
+  <text x="40" y="498" fill="#ecebfa" font-family="sans-serif" font-size="14">Dr. Aarav Mehta · 01:05</text>
+</svg>
+

@@ -1,0 +1,46 @@
+/* Global scroll progress indicator driven by StringTune StringProgress */
+.scroll-progress-bar {
+  transform-origin: left center;
+  transform: scaleX(var(--scroll-progress, 0));
+  will-change: transform;
+}
+
+/* Subtle parallax target powered by StringTune StringParallax */
+.string-parallax-frame {
+  will-change: transform;
+}
+
+/* StringTune StringMarquee seamless medical trust ribbon */
+.string-marquee-host {
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.string-marquee-host [data-string-marquee-track] {
+  display: flex;
+  align-items: center;
+  width: max-content;
+}
+
+.string-marquee-host [data-string-marquee-part] {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+/* GSAP pre-animation safety: keep content visible if JS disabled or reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  .gsap-hero-item,
+  .gsap-reveal,
+  .gsap-stagger-card {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .scroll-progress-bar {
+    display: none;
+  }
+}
+

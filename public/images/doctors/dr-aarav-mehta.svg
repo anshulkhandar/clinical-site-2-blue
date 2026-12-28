@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="640" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f5f5fb"/>
+      <stop offset="60%" stop-color="#ecebfa"/>
+      <stop offset="100%" stop-color="#e2e2f0"/>
+    </linearGradient>
+    <linearGradient id="coatGrad" x1="320" y1="380" x2="320" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f1f1f9"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="760" fill="url(#bgGrad)"/>
+  <!-- Subtle architectural consultation window light -->
+  <rect x="38" y="42" width="180" height="320" rx="12" fill="#ffffff" fill-opacity="0.55"/>
+  <line x1="38" y1="145" x2="218" y2="145" stroke="#e2e2f0" stroke-width="3"/>
+  <line x1="38" y1="255" x2="218" y2="255" stroke="#e2e2f0" stroke-width="3"/>
+  <circle cx="515" cy="140" r="88" fill="#ec7438" fill-opacity="0.1"/>
+  <!-- Shoulders / White Medical Coat -->
+  <path d="M105 760C115 570 185 470 265 445L320 480L375 445C455 470 525 570 535 760H105Z" fill="url(#coatGrad)" stroke="#d5d5e8" stroke-width="2"/>
+  <!-- Navy Inner Shirt & Collar -->
+  <path d="M268 446L320 568L372 446C356 438 338 434 320 434C302 434 284 438 268 446Z" fill="#0f0164"/>
+  <!-- Coat Lapels -->
+  <path d="M265 445L238 518L290 555L320 595L268 446Z" fill="#ffffff" stroke="#d5d5e8" stroke-width="1.5"/>
+  <path d="M375 445L402 518L350 555L320 595L372 446Z" fill="#ffffff" stroke="#d5d5e8" stroke-width="1.5"/>
+  <!-- Neck -->
+  <rect x="286" y="368" width="68" height="82" rx="28" fill="#d89b74"/>
+  <path d="M286 385C305 402 335 402 354 385V368H286V385Z" fill="#c4855d"/>
+  <!-- Head -->
+  <path d="M236 258C236 196 272 154 320 154C368 154 404 196 404 258C404 322 367 382 320 382C273 382 236 322 236 258Z" fill="#e2a882"/>
+  <!-- Ears -->
+  <ellipse cx="233" cy="272" rx="11" ry="20" fill="#d89b74"/>
+  <ellipse cx="407" cy="272" rx="11" ry="20" fill="#d89b74"/>
+  <!-- Hair -->
+  <path d="M232 248C228 190 264 136 322 136C382 136 414 186 408 248C395 212 374 192 322 190C276 188 248 214 232 248Z" fill="#181533"/>
+  <!-- Eyebrows & Warm Eyes -->
+  <path d="M266 244C276 238 292 238 302 243" stroke="#181533" stroke-width="4" stroke-linecap="round"/>
+  <path d="M338 243C348 238 364 238 374 244" stroke="#181533" stroke-width="4" stroke-linecap="round"/>
+  <!-- Glasses -->
+  <rect x="258" y="250" width="52" height="34" rx="10" stroke="#0f0164" stroke-width="3.5" fill="#ffffff" fill-opacity="0.18"/>
+  <rect x="330" y="250" width="52" height="34" rx="10" stroke="#0f0164" stroke-width="3.5" fill="#ffffff" fill-opacity="0.18"/>
+  <line x1="310" y1="264" x2="330" y2="264" stroke="#0f0164" stroke-width="3.5"/>
+  <circle cx="284" cy="267" r="5" fill="#181533"/>
+  <circle cx="356" cy="267" r="5" fill="#181533"/>
+  <!-- Nose & Reassuring Smile -->
+  <path d="M320 268V304C320 310 314 314 309 314" stroke="#be7e57" stroke-width="3" stroke-linecap="round"/>
+  <path d="M294 334C308 345 332 345 346 334" stroke="#99563c" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Stethoscope -->
+  <path d="M245 456C226 520 225 585 246 628" stroke="#0e0a34" stroke-width="8" stroke-linecap="round"/>
+  <path d="M395 456C414 520 415 585 394 628" stroke="#0e0a34" stroke-width="8" stroke-linecap="round"/>
+  <path d="M246 628C268 668 372 668 394 628" stroke="#0e0a34" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="246" cy="645" r="18" fill="#ec7438" stroke="#0f0164" stroke-width="4"/>
+  <!-- Name Pocket Badge -->
+  <rect x="378" y="545" width="84" height="38" rx="6" fill="#ecebfa" stroke="#0f0164" stroke-width="1.5"/>
+  <line x1="390" y1="560" x2="448" y2="560" stroke="#0f0164" stroke-width="3" stroke-linecap="round"/>
+  <line x1="390" y1="571" x2="432" y2="571" stroke="#ec7438" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Subtle Demo Portrait Label -->
+  <rect x="20" y="20" width="168" height="28" rx="14" fill="#ffffff" fill-opacity="0.9" stroke="#e2e2f0"/>
+  <text x="104" y="38" text-anchor="middle" fill="#4e4c6c" font-family="sans-serif" font-size="11" font-weight="600" letter-spacing="0.8">DEMO PHYSICIAN PORTRAIT</text>
+</svg>
+

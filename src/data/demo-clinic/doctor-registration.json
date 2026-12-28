@@ -1,0 +1,30 @@
+{
+  "demoMode": true,
+  "doctors": [
+    {
+      "id": "dr-aarav-mehta",
+      "name": "Dr. Aarav Mehta",
+      "role": "Lead Consultant Physician",
+      "qualifications": "MBBS, MD (Internal Medicine)",
+      "speciality": "Internal Medicine & Adult Primary Care",
+      "registrationCouncil": "Maharashtra Medical Council (DEMO)",
+      "registrationNumber": "MMC/DEMO/2018/09421",
+      "experience": "11+ Years (Demo)",
+      "certificateTitle": "MD Internal Medicine & MMC Registration (DEMO)",
+      "certificateImage": "/images/credentials/doctor-degree-cert.svg"
+    },
+    {
+      "id": "dr-meera-deshmukh",
+      "name": "Dr. Meera Deshmukh",
+      "role": "Associate Physician (Visiting — Demo)",
+      "qualifications": "MBBS, DNB (Family Medicine)",
+      "speciality": "Family Medicine & Preventive Health",
+      "registrationCouncil": "Maharashtra Medical Council (DEMO)",
+      "registrationNumber": "MMC/DEMO/2020/11834",
+      "experience": "6+ Years (Demo)",
+      "certificateTitle": "DNB Family Medicine & MMC Registration (DEMO)",
+      "certificateImage": "/images/credentials/doctor-degree-cert.svg"
+    }
+  ]
+}
+

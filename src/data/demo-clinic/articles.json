@@ -1,0 +1,164 @@
+{
+  "demoMode": true,
+  "articles": [
+    {
+      "id": "art-1",
+      "slug": "managing-type-2-diabetes-beyond-fasting-sugar",
+      "title": "Managing Type 2 Diabetes Beyond Fasting Blood Sugar",
+      "category": "Metabolic Health",
+      "publishedDate": "2026-11-18",
+      "readTime": "5 min read",
+      "excerpt": "Why HbA1c, post-meal glucose, blood pressure, and kidney screening together tell the full diabetes story.",
+      "image": "/images/articles/article-1.svg",
+      "sections": [
+        {
+          "heading": "Why one morning fasting test is incomplete",
+          "body": "Many patients check only fasting blood sugar once every few months. While fasting values show overnight glucose balance, post-meal elevations and 3-month HbA1c averages often reveal silent glucose variability earlier."
+        },
+        {
+          "heading": "Looking at the whole metabolic picture",
+          "body": "Comprehensive diabetes follow-up in internal medicine goes beyond sugar numbers. Monitoring blood pressure, LDL cholesterol, serum creatinine, and urine microalbumin protects blood vessels, kidneys, and nerves proactively."
+        },
+        {
+          "heading": "Practical everyday adjustments",
+          "body": "Consistent meal spacing, brisk 20-minute post-dinner walks, adequate sleep, and never skipping scheduled medication reviews help keep HbA1c steady without extreme crash diets."
+        }
+      ],
+      "keyTakeaways": [
+        "Pair fasting readings with periodic 2-hour post-meal checks and quarterly/half-yearly HbA1c.",
+        "Include annual urine albumin, kidney function, eye, and foot checks.",
+        "Discuss any hypoglycaemia (dizziness or sweating) immediately with your physician."
+      ]
+    },
+    {
+      "id": "art-2",
+      "slug": "accurate-home-blood-pressure-monitoring",
+      "title": "How to Measure Blood Pressure Accurately at Home",
+      "category": "Cardiovascular",
+      "publishedDate": "2026-11-02",
+      "readTime": "4 min read",
+      "excerpt": "Simple posture, cuff-size, and timing steps that give your physician reliable home blood pressure logs.",
+      "image": "/images/articles/article-2.svg",
+      "sections": [
+        {
+          "heading": "Prepare quietly for five minutes",
+          "body": "Avoid tea, coffee, or brisk walking for 30 minutes before checking blood pressure. Empty your bladder and sit calmly with your back supported and feet flat on the floor for five minutes."
+        },
+        {
+          "heading": "Cuff placement matters",
+          "body": "Wrap a validated upper-arm cuff directly over bare skin—not over thick sleeves—with the arm resting comfortably on a table at heart level."
+        },
+        {
+          "heading": "How to log readings for your visit",
+          "body": "Take two readings one minute apart in the morning and evening for 5 to 7 days before your appointment, and bring the notebook or photo to your OPD review."
+        }
+      ],
+      "keyTakeaways": [
+        "Upper-arm automated cuffs are generally more reliable than wrist monitors.",
+        "Do not panic over a single elevated reading taken during stress or pain.",
+        "Never stop prescribed BP tablets abruptly without consulting your doctor."
+      ]
+    },
+    {
+      "id": "art-3",
+      "slug": "hypothyroidism-common-questions-answered",
+      "title": "Hypothyroidism: Common Questions Answered",
+      "category": "Endocrine Care",
+      "publishedDate": "2026-10-14",
+      "readTime": "5 min read",
+      "excerpt": "Understanding TSH ranges, empty-stomach dosing, and why mild elevations sometimes only need repeat monitoring.",
+      "image": "/images/articles/article-3.svg",
+      "sections": [
+        {
+          "heading": "Borderline TSH does not always require immediate tablets",
+          "body": "A slightly raised TSH with normal Free T4 (subclinical hypothyroidism) can occur transiently after viral illness or stress. Repeating the test after 6–8 weeks often clarifies whether treatment is truly needed."
+        },
+        {
+          "heading": "Getting tablet timing right",
+          "body": "Levothyroxine absorbs best on an empty stomach with plain water, 30–45 minutes before morning tea or breakfast. Keep iron, calcium, and acidity capsules spaced at least 4 hours away."
+        }
+      ],
+      "keyTakeaways": [
+        "Keep the same brand and consistent morning routine whenever possible.",
+        "Recheck TSH 6–8 weeks after any dose change.",
+        "Inform your physician immediately if planning pregnancy, as thyroid targets change."
+      ]
+    },
+    {
+      "id": "art-4",
+      "slug": "monsoon-and-seasonal-fevers-when-to-test",
+      "title": "Monsoon & Seasonal Fevers in Pune: When to Test",
+      "category": "Infectious Illness",
+      "publishedDate": "2026-09-21",
+      "readTime": "4 min read",
+      "excerpt": "Distinguishing self-limiting viral flu from dengue, typhoid, and bacterial infections safely.",
+      "image": "/images/articles/article-4.svg",
+      "sections": [
+        {
+          "heading": "Timing diagnostic blood tests properly",
+          "body": "Testing blood counts or typhoid panels within the very first few hours of fever can miss diagnostic patterns. Physicians typically evaluate symptom duration, exposure history, and physical findings before choosing targeted tests."
+        },
+        {
+          "heading": "Medication safety during acute fever",
+          "body": "During seasonal outbreaks where dengue is possible, avoid unsupervised over-the-counter NSAID painkillers unless cleared by a doctor, and prioritise steady oral hydration."
+        }
+      ],
+      "keyTakeaways": [
+        "Track exact temperature readings and timing of chills or body aches.",
+        "Seek prompt medical care for persistent vomiting, dizziness, breathing difficulty, or bleeding spots.",
+        "Avoid leftover antibiotics without a physician's evaluation."
+      ]
+    },
+    {
+      "id": "art-5",
+      "slug": "fatigue-vitamin-d-and-b12-deficiency-in-adults",
+      "title": "Persistent Fatigue: Could It Be Vitamin D, B12, or Iron?",
+      "category": "Nutrition",
+      "publishedDate": "2026-08-30",
+      "readTime": "4 min read",
+      "excerpt": "How physicians evaluate low energy without jumping straight to random multivitamin courses.",
+      "image": "/images/articles/article-5.svg",
+      "sections": [
+        {
+          "heading": "Why fatigue has multiple overlapping causes",
+          "body": "Low haemoglobin, Vitamin B12 deficiency, Vitamin D insufficiency, hypothyroidism, and poor sleep frequently feel identical. Confirming which pathway is low prevents months of ineffective guesswork."
+        },
+        {
+          "heading": "Targeted correction and maintenance",
+          "body": "Once confirmed on blood testing, a time-bound replacement dose followed by sustainable dietary and sunlight habits restores stores safely."
+        }
+      ],
+      "keyTakeaways": [
+        "Vegetarian diets and long indoor work hours increase B12 and Vitamin D risk.",
+        "Long-term metformin or acid-suppressing medicine use can lower B12 absorption.",
+        "Avoid taking unsupervised high-dose Vitamin D injections or weekly megadoses indefinitely."
+      ]
+    },
+    {
+      "id": "art-6",
+      "slug": "preparing-for-your-annual-health-checkup",
+      "title": "Preparing for Your Annual Adult Health Check-up",
+      "category": "Preventive Health",
+      "publishedDate": "2026-08-05",
+      "readTime": "4 min read",
+      "excerpt": "What to fast for, what medicines to bring, and how to get real clarity from preventive blood tests.",
+      "image": "/images/articles/article-6.svg",
+      "sections": [
+        {
+          "heading": "Before your morning blood draw",
+          "body": "An 8–10 hour overnight water-only fast is usually ideal when fasting glucose and lipid profiles are included. Drink plain water normally so blood collection stays comfortable."
+        },
+        {
+          "heading": "Bring your complete medication list",
+          "body": "Include blood pressure, thyroid, diabetes, and over-the-counter supplements or photos of pill strips so your doctor can review interactions and dosing accurately."
+        }
+      ],
+      "keyTakeaways": [
+        "Select tests tailored to your age and family history rather than random 80-test bundles.",
+        "Always schedule a physician review after receiving lab PDFs.",
+        "Keep previous year's reports handy for trend comparison."
+      ]
+    }
+  ]
+}
+

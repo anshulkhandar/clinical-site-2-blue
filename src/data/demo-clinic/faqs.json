@@ -1,0 +1,66 @@
+{
+  "demoMode": true,
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "What medical conditions does Dr. Aarav Mehta treat?",
+      "answer": "As an Internal Medicine Specialist (demo profile), Dr. Mehta evaluates and manages adult acute and chronic conditions including Type 2 diabetes, hypertension, thyroid disorders, respiratory infections, anaemia, gastrointestinal complaints, cholesterol disorders, UTIs, seasonal fevers, vitamin deficiencies, arthritis, and geriatric multi-condition care."
+    },
+    {
+      "id": "faq-2",
+      "question": "What are the consultation fees and how can I view the full clinic rate list?",
+      "answer": "In-person OPD consultations are ₹700 (20–30 minutes) and online video consultations are ₹1,000 (15–20 minutes) in this demo clinic configuration. A complete public rate list covering services, facilities, procedures, and investigations is available in English, Marathi, and Hindi on the Rate List (/pricing) page, along with a downloadable PDF."
+    },
+    {
+      "id": "faq-3",
+      "question": "What are the OPD timings at Baner and Aundh clinics?",
+      "answer": "Mehta Internal Medicine Clinic (Baner) operates Monday to Saturday from 10:00 am – 1:00 pm and 5:30 pm – 8:30 pm (Saturday evening until 8:00 pm). Aundh Diagnostics & Polyclinic operates Monday to Saturday from 2:00 pm – 4:30 pm (Saturday until 4:00 pm). Sundays are by prior urgent appointment only."
+    },
+    {
+      "id": "faq-4",
+      "question": "How do I book an appointment?",
+      "answer": "You can request a consultation in seconds via WhatsApp (+91 95610 28609) using any Book Appointment button or the structured booking form on the /book page, or by calling clinic reception directly. Self-serve online slot booking is labelled as an upcoming phase."
+    },
+    {
+      "id": "faq-5",
+      "question": "Are online video consultations available for follow-ups and report reviews?",
+      "answer": "Yes. Online video consultations (15–20 minutes) are available for follow-up reviews, lab report interpretation, medication adjustments, and chronic disease check-ins, followed by a digital prescription."
+    },
+    {
+      "id": "faq-6",
+      "question": "What documents or reports should I bring for my first visit?",
+      "answer": "Please bring your current list of daily medicines (or clear photos of tablet strips), blood test reports from the last 6–12 months, any discharge summaries or imaging reports, and a 5–7 day log of home blood pressure or blood sugar readings if you monitor them."
+    },
+    {
+      "id": "faq-7",
+      "question": "Should I get blood tests done before my consultation?",
+      "answer": "It is not mandatory to get fresh tests before a first visit. Bringing any existing recent reports is helpful; Dr. Mehta will advise only the specific tests needed after examining you."
+    },
+    {
+      "id": "faq-8",
+      "question": "Are home visits available for elderly or immobile patients?",
+      "answer": "Selective non-emergency home visits are available around Baner, Balewadi, Aundh, and Pashan subject to physician schedule. Because charges depend on distance and timing, please enquire on WhatsApp for confirmation."
+    },
+    {
+      "id": "faq-9",
+      "question": "What is the follow-up consultation policy?",
+      "answer": "In-person OPD consultations include one complimentary short follow-up or report review within 7 days for the same clinical episode. Online consultations include a 3-day message clarification window for the active prescription."
+    },
+    {
+      "id": "faq-10",
+      "question": "How do I download the clinic rate card PDF in English, Marathi, or Hindi?",
+      "answer": "Visit the Rate List section or /pricing page, choose English, मराठी, or हिन्दी from the language selector, and click 'Download Rate Card PDF'. The PDF uses the exact live rate-list data in your selected language."
+    },
+    {
+      "id": "faq-11",
+      "question": "Where are the clinic locations and is parking available?",
+      "answer": "The main demo clinic is on Baner High Street Road (Emerald Plaza, Suite 204), and visiting OPD is at Aundh Diagnostics & Polyclinic (Parihar Square, ITI Road). Direct Google Maps directions are linked on every location card."
+    },
+    {
+      "id": "faq-12",
+      "question": "Where can I verify doctor qualifications and clinic registration details?",
+      "answer": "Both clinic establishment registration details and doctor qualification/medical council registration records (clearly marked DEMO DATA in this template) are publicly displayed in the Credentials section on the homepage with a document preview viewer."
+    }
+  ]
+}
+

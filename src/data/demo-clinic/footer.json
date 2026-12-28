@@ -1,0 +1,21 @@
+{
+  "demoMode": true,
+  "description": "Consultant Internal Medicine Physician practising at Mehta Internal Medicine Clinic (Baner) and Aundh Polyclinic, Pune — thorough, evidence-based adult primary care.",
+  "practiceLinks": [
+    { "label": "About Dr. Aarav Mehta", "href": "/about" },
+    { "label": "Services & Fees", "href": "/services" },
+    { "label": "Public Rate List", "href": "/pricing" },
+    { "label": "Conditions Treated", "href": "/conditions" },
+    { "label": "Doctor Credentials", "href": "/#credentials" },
+    { "label": "Health Articles", "href": "/articles" },
+    { "label": "Book Appointment", "href": "/book" },
+    { "label": "Contact & Timings", "href": "/contact" }
+  ],
+  "legalLinks": [
+    { "label": "Privacy Policy", "href": "/privacy" },
+    { "label": "Medical Disclaimer", "href": "/disclaimer" }
+  ],
+  "copyright": "© 2026 Mehta Internal Medicine Clinic (Demo Template). Fictional demonstration clinic data.",
+  "disclaimerNote": "Information on this website is for general patient education and is not a substitute for personal medical consultation. In an emergency, call 108 or 112."
+}
+

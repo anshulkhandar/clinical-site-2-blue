@@ -1,0 +1,86 @@
+{
+  "demoMode": true,
+  "handle": "@dr.aaravmehta.demo",
+  "profileUrl": "https://www.instagram.com/",
+  "tips": [
+    {
+      "id": "tip-1",
+      "category": "Diabetes",
+      "title": "Understanding HbA1c vs Fasting Blood Sugar",
+      "explanation": "Why a single normal fasting reading does not always tell the full 3-month glucose story.",
+      "duration": "01:15",
+      "thumbnail": "/images/videos/tip-1.svg",
+      "keyTakeaways": [
+        "HbA1c reflects average glucose across ~90–120 days.",
+        "Post-meal spikes can raise HbA1c even when morning fasting looks normal.",
+        "Anaemia or recent blood loss can affect HbA1c accuracy—always interpret with a physician."
+      ]
+    },
+    {
+      "id": "tip-2",
+      "category": "Thyroid",
+      "title": "When and How to Take Your Thyroid Tablet",
+      "explanation": "Simple timing habits with coffee, iron, and calcium that prevent fluctuating TSH levels.",
+      "duration": "00:58",
+      "thumbnail": "/images/videos/tip-2.svg",
+      "keyTakeaways": [
+        "Take levothyroxine on an empty stomach with plain water.",
+        "Wait 30–45 minutes before tea, coffee, or breakfast.",
+        "Keep calcium or iron supplements at least 4 hours apart."
+      ]
+    },
+    {
+      "id": "tip-3",
+      "category": "Hypertension",
+      "title": "3 Common Home Blood Pressure Reading Mistakes",
+      "explanation": "Cuff placement, posture, and resting for 5 minutes before pressing start.",
+      "duration": "01:22",
+      "thumbnail": "/images/videos/tip-3.svg",
+      "keyTakeaways": [
+        "Sit quietly with back supported and feet flat on the floor for 5 minutes.",
+        "Keep the arm supported at heart level—do not measure over thick sleeves.",
+        "Log morning and evening readings for 5 days before a medication review."
+      ]
+    },
+    {
+      "id": "tip-4",
+      "category": "Nutrition",
+      "title": "Vitamin D & B12 Fatigue Clues in Adults",
+      "explanation": "Distinguishing nutritional deficiency aches from thyroid or sleep-related tiredness.",
+      "duration": "01:08",
+      "thumbnail": "/images/videos/tip-4.svg",
+      "keyTakeaways": [
+        "Low B12 may show up as tingling in feet, fatigue, or memory fog.",
+        "Vitamin D supplementation works best for a defined period rather than indefinite megadosing.",
+        "Always check baseline levels before starting high-strength courses."
+      ]
+    },
+    {
+      "id": "tip-5",
+      "category": "Fever Care",
+      "title": "Monsoon Viral Fever: Red Flags Not to Ignore",
+      "explanation": "Knowing when home rest is sufficient and when prompt clinical evaluation is required.",
+      "duration": "01:30",
+      "thumbnail": "/images/videos/tip-5.svg",
+      "keyTakeaways": [
+        "Avoid self-medicating with leftover antibiotics or strong NSAID painkillers during viral fever.",
+        "Seek immediate medical review for persistent vomiting, dizziness, breathing trouble, or rash.",
+        "Stay hydrated with oral fluids and track temperature timings."
+      ]
+    },
+    {
+      "id": "tip-6",
+      "category": "Preventive Care",
+      "title": "What Actually Belongs in an Annual Check-up",
+      "explanation": "Choosing evidence-based baseline blood tests after age 30 instead of oversized panels.",
+      "duration": "01:05",
+      "thumbnail": "/images/videos/tip-6.svg",
+      "keyTakeaways": [
+        "Start with blood pressure, fasting glucose/HbA1c, lipid profile, CBC, creatinine, and LFT.",
+        "Add thyroid or vitamin tests when symptoms or family history indicate.",
+        "Discuss results with a physician who knows your medical context."
+      ]
+    }
+  ]
+}
+
