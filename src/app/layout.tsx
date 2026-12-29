@@ -1,27 +1,30 @@
 import type { Metadata } from "next";
-import { Fraunces, Inter } from "next/font/google";
+import { Plus_Jakarta_Sans, Source_Serif_4 } from "next/font/google";
 import "./globals.css";
 import { StringTuneProvider } from "@/animations/string-tune/StringTuneProvider";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { FloatingWhatsApp } from "@/components/layout/FloatingWhatsApp";
+import { MobileBottomDock } from "@/components/layout/MobileBottomDock";
+import { PageTransition } from "@/components/layout/PageTransition";
 import {
   getDoctorData,
   getLocationsData,
   getSiteData,
 } from "@/lib/data/clinic-data";
 
-const fraunces = Fraunces({
+const sourceSerif = Source_Serif_4({
   subsets: ["latin"],
-  variable: "--font-fraunces",
+  variable: "--font-source-serif",
   display: "swap",
   weight: ["400", "500", "600", "700"],
 });
 
-const inter = Inter({
+const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
-  variable: "--font-inter",
+  variable: "--font-jakarta",
   display: "swap",
+  weight: ["400", "500", "600", "700"],
 });
 
 const site = getSiteData();
@@ -67,9 +70,16 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${fraunces.variable} ${inter.variable} h-full antialiased`}
+      className={`${sourceSerif.variable} ${jakarta.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-white text-[#0e0a34] font-body">
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `if (!window.location.hash) { if ("scrollRestoration" in window.history) window.history.scrollRestoration = "manual"; window.scrollTo(0, 0); }`,
+          }}
+        />
+      </head>
+      <body className="min-h-full flex flex-col bg-white text-[#13182b] font-body">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
@@ -85,9 +95,12 @@ export default function RootLayout({
             data-string-exit-vp="bottom"
           >
             <Header />
-            <main className="flex-1">{children}</main>
+            <main className="flex-1">
+              <PageTransition>{children}</PageTransition>
+            </main>
             <Footer />
             <FloatingWhatsApp />
+            <MobileBottomDock />
           </div>
         </StringTuneProvider>
       </body>

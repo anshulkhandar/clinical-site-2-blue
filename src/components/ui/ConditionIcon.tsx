@@ -44,12 +44,12 @@ const ICON_MAP = {
 
 export function ConditionIcon({
   name,
-  className = "h-5 w-5",
+  className = "h-[18px] w-[18px]",
 }: {
   name: string;
   className?: string;
 }) {
   const Icon = ICON_MAP[name as keyof typeof ICON_MAP] ?? Stethoscope;
-  return <Icon className={className} aria-hidden="true" />;
+  return <Icon className={className} strokeWidth={1.5} aria-hidden="true" />;
 }
 

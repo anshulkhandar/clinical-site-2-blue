@@ -8,14 +8,13 @@
     { "label": "Conditions Treated", "href": "/conditions" },
     { "label": "Doctor Credentials", "href": "/#credentials" },
     { "label": "Health Articles", "href": "/articles" },
-    { "label": "Book Appointment", "href": "/book" },
-    { "label": "Contact & Timings", "href": "/contact" }
+    { "label": "Contact & Appointments", "href": "/contact" }
   ],
   "legalLinks": [
     { "label": "Privacy Policy", "href": "/privacy" },
     { "label": "Medical Disclaimer", "href": "/disclaimer" }
   ],
-  "copyright": "© 2026 Mehta Internal Medicine Clinic (Demo Template). Fictional demonstration clinic data.",
+  "copyright": "© 2026 Mehta Internal Medicine Clinic. All rights reserved.",
   "disclaimerNote": "Information on this website is for general patient education and is not a substitute for personal medical consultation. In an emergency, call 108 or 112."
 }
 

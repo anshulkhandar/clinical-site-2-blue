@@ -13,7 +13,7 @@ export default function DisclaimerPage() {
   return (
     <>
       <PageHeroBanner
-        eyebrow="CLINICAL NOTICE"
+        eyebrow="Clinical notice"
         title={disclaimer.title}
         subtitle={`Last updated: ${disclaimer.lastUpdated}`}
         breadcrumbLabel="Medical Disclaimer"
@@ -21,16 +21,16 @@ export default function DisclaimerPage() {
 
       <section className="section-padding bg-white">
         <div className="container-clinic max-w-3xl space-y-6">
-          <p className="rounded-[12px] border border-[#ec7438]/40 bg-[#fff6f0] p-5 text-sm leading-relaxed text-[#0e0a34]">
+          <p className="rounded-[12px] border border-[#c85c29]/40 bg-[#fdf4ef] p-5 text-sm leading-relaxed text-[#13182b]">
             {disclaimer.intro}
           </p>
 
           {disclaimer.sections.map((sec) => (
             <div key={sec.heading} className="space-y-2">
-              <h2 className="font-display text-xl font-medium text-[#0e0a34]">
+              <h2 className="font-display text-xl font-medium text-[#13182b]">
                 {sec.heading}
               </h2>
-              <p className="text-sm leading-relaxed text-[#4e4c6c]">{sec.body}</p>
+              <p className="text-sm leading-relaxed text-[#4e566e]">{sec.body}</p>
             </div>
           ))}
         </div>

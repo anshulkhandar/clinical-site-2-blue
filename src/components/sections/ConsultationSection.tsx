@@ -1,7 +1,5 @@
 import Link from "next/link";
 import { AlertCircle, Check, Clock, MapPin } from "lucide-react";
-import { buildWhatsAppUrl } from "@/lib/whatsapp/whatsapp-utils";
-import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 import type { ConsultationOption } from "@/types/clinic";
 
 export function ConsultationSection({
@@ -12,128 +10,113 @@ export function ConsultationSection({
   doctorShortName: string;
 }) {
   return (
-    <section id="consultations" className="section-padding navy-band">
+    <section id="consultations" className="py-12 sm:py-14 navy-band">
       <div className="container-clinic">
         <div className="gsap-reveal mx-auto max-w-2xl text-center">
-          <span className="eyebrow-label eyebrow-label-light">CONSULTATIONS &amp; FEES</span>
-          <h2 className="font-display mt-3 text-3xl font-medium tracking-tight text-white sm:text-[2.5rem]">
+          <span className="eyebrow-label eyebrow-label-light">Consultations &amp; fees</span>
+          <h2 className="font-display mt-2 text-3xl font-medium tracking-tight text-white sm:text-4xl">
             Ways to see {doctorShortName}
           </h2>
-          <p className="mt-3 text-base text-[#ecebfa]/85">
-            Transparent consultation fees with no hidden charges. Choose an in-clinic visit, a scheduled online video review, or a selective home assessment.
+          <p className="mt-2 text-sm text-[#eaedf7]/85 sm:text-base">
+            Transparent fees with no surprises — choose in-clinic, online video, or selective home visit.
           </p>
         </div>
 
-        <div className="mt-10 grid gap-6 lg:grid-cols-3">
+        <div className="mt-7 grid gap-5 lg:grid-cols-3">
           {options.map((opt) => {
             const highlighted = Boolean(opt.isPopular);
             return (
               <article
                 key={opt.id}
-                className={`gsap-stagger-card flex flex-col justify-between rounded-[14px] border bg-white p-6 text-[#0e0a34] shadow-[0_8px_24px_rgba(14,10,52,0.16)] ${
-                  highlighted ? "border-2 border-[#ec7438] ring-4 ring-[#ec7438]/15" : "border-[#e2e2f0]"
+                className={`gsap-stagger-card flex flex-col justify-between rounded-[14px] border bg-white p-5 text-[#13182b] shadow-[0_8px_24px_rgba(19,24,43,0.12)] ${
+                  highlighted ? "border-2 border-[#c85c29]" : "border-[#e2e6f0]"
                 }`}
               >
                 <div>
                   <div className="flex items-center justify-between gap-2">
                     <span
-                      className={`inline-flex rounded-full px-3 py-1 text-[11px] font-semibold tracking-wide ${
+                      className={`inline-flex rounded-full px-2.5 py-0.5 text-[11px] font-semibold tracking-wide ${
                         highlighted
-                          ? "bg-[#ec7438] text-[#0f0164]"
-                          : "bg-[#ecebfa] text-[#0f0164]"
+                          ? "bg-[#c85c29] text-white"
+                          : "bg-[#eaedf7] text-[#162044]"
                       }`}
                     >
                       {opt.badge}
                     </span>
-                    <span className="inline-flex items-center gap-1 text-xs font-medium text-[#4e4c6c]">
-                      <Clock className="h-3.5 w-3.5" />
+                    <span className="inline-flex items-center gap-1 text-[11px] font-medium text-[#4e566e]">
+                      <Clock className="h-3 w-3" />
                       {opt.duration}
                     </span>
                   </div>
 
-                  <h3 className="font-display mt-4 text-2xl font-medium text-[#0e0a34]">
+                  <h3 className="font-display mt-3 text-[1.25rem] font-medium leading-snug text-[#13182b]">
                     {opt.name}
                   </h3>
 
-                  <div className="mt-3 flex items-baseline gap-2">
-                    <span className="font-display text-3xl font-semibold text-[#0f0164]">
+                  <div className="mt-2 flex items-baseline gap-2">
+                    <span className="font-display text-2xl font-medium text-[#162044] tabular-nums">
                       {opt.priceDisplay}
                     </span>
-                    <span className="text-xs text-[#4e4c6c]">
-                      {opt.priceAmount ? "standard demo fee" : "varies by distance & time"}
+                    <span className="text-xs text-[#4e566e]">
+                      {opt.priceAmount ? "standard consultation fee" : "varies by distance & time"}
                     </span>
                   </div>
 
-                  <p className="mt-3 text-sm leading-relaxed text-[#4e4c6c]">
+                  <p className="mt-2 text-[13px] leading-snug text-[#4e566e]">
                     {opt.description}
                   </p>
 
-                  <div className="mt-4 space-y-1.5 rounded-[10px] bg-[#f7f7fc] p-3 text-xs text-[#4e4c6c]">
-                    <p className="flex items-start gap-2">
-                      <MapPin className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#0f0164]" />
-                      <span>{opt.location}</span>
+                  <div className="mt-3 flex flex-col gap-1 rounded-[8px] bg-[#f8f9fc] px-2.5 py-2 text-[11.5px] text-[#4e566e]">
+                    <p className="flex items-center gap-1.5 truncate">
+                      <MapPin className="h-3 w-3 shrink-0 text-[#162044]" />
+                      <span className="truncate">{opt.location}</span>
                     </p>
-                    <p className="flex items-start gap-2">
-                      <Clock className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#0f0164]" />
-                      <span>{opt.operatingHours}</span>
+                    <p className="flex items-center gap-1.5 truncate">
+                      <Clock className="h-3 w-3 shrink-0 text-[#162044]" />
+                      <span className="truncate">{opt.operatingHours}</span>
                     </p>
                   </div>
 
-                  <ul className="mt-5 space-y-2.5 text-sm text-[#0e0a34]">
+                  <ul className="mt-3.5 space-y-1.5 text-[13px] leading-snug text-[#13182b]">
                     {opt.included.map((inc) => (
-                      <li key={inc} className="flex items-start gap-2.5">
-                        <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#1e7149]" />
+                      <li key={inc} className="flex items-start gap-2">
+                        <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#167940]" />
                         <span>{inc}</span>
                       </li>
                     ))}
                   </ul>
-
-                  <p className="mt-4 border-t border-[#f1f1f9] pt-3 text-xs text-[#4e4c6c]">
-                    {opt.followUpInfo}
-                  </p>
-
-                  {opt.emergencyNote && (
-                    <div className="mt-3 flex items-start gap-2 rounded-[10px] border border-[#b42318]/20 bg-[#fef2f2] p-2.5 text-[11px] leading-relaxed text-[#b42318]">
-                      <AlertCircle className="mt-0.5 h-3.5 w-3.5 shrink-0" />
-                      <span>{opt.emergencyNote}</span>
-                    </div>
-                  )}
                 </div>
 
-                <div className="mt-6">
-                  {opt.ctaType === "whatsapp" ? (
-                    <a
-                      href={buildWhatsAppUrl(opt.bookingMessage)}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex w-full items-center justify-center gap-2 rounded-[10px] border border-[#0f0164] bg-[#0f0164] px-4 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#2a1c9a]"
-                    >
-                      <WhatsAppIcon className="h-4 w-4 text-[#25d366]" />
-                      <span>{opt.ctaLabel}</span>
-                    </a>
+                <div className="mt-4 border-t border-[#eef0f6] pt-3">
+                  {opt.emergencyNote ? (
+                    <p className="mb-3 flex items-center gap-1.5 text-[11px] font-medium text-[#b42318]">
+                      <AlertCircle className="h-3.5 w-3.5 shrink-0" />
+                      <span>{opt.emergencyNote}</span>
+                    </p>
                   ) : (
-                    <Link
-                      href={`/book?type=${opt.id}`}
-                      className={`flex w-full items-center justify-center gap-2 rounded-[10px] px-4 py-3 text-sm font-semibold transition-all ${
-                        highlighted
-                          ? "bg-[#ec7438] text-[#0f0164] hover:brightness-95"
-                          : "bg-[#0f0164] text-white hover:bg-[#2a1c9a]"
-                      }`}
-                    >
-                      <span>{opt.ctaLabel}</span>
-                    </Link>
+                    <p className="mb-3 text-[11px] text-[#4e566e]">{opt.followUpInfo}</p>
                   )}
+
+                  <Link
+                    href={`/contact?type=${opt.id}`}
+                    className={`flex w-full items-center justify-center gap-2 rounded-[10px] px-4 py-2.5 text-sm font-semibold transition-colors ${
+                      highlighted
+                        ? "bg-[#c85c29] text-white hover:brightness-95"
+                        : "bg-[#162044] text-white hover:bg-[#24346b]"
+                    }`}
+                  >
+                    <span>{opt.ctaLabel}</span>
+                  </Link>
                 </div>
               </article>
             );
           })}
         </div>
 
-        <p className="mt-8 text-center text-xs text-[#ecebfa]/75">
-          Fees displayed are demonstration values — confirm at booking. For a medical emergency call <strong>108</strong> or <strong>112</strong>.
+        <p className="mt-5 text-center text-[11.5px] text-[#eaedf7]/75">
+          Fees displayed are subject to confirmation at booking. For a medical emergency call <strong>108</strong> or <strong>112</strong>.
         </p>
       </div>
     </section>
   );
 }
-

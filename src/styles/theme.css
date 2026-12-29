@@ -1,56 +1,48 @@
-/* Semantic tokens sampled from https://www.doctorvidya.com/ */
+/* Clean clinical editorial tokens */
 :root {
   --page-background: #ffffff;
-  --section-background: #f5f5fb;
-  --primary-text: #0e0a34;
-  --secondary-text: #4e4c6c;
-  --primary-accent: #0f0164;
-  --primary-dark: #090044;
-  --primary-bright: #2a1c9a;
-  --secondary-accent: #ec7438;
-  --eyebrow-accent: #b24c14;
+  --section-background: #f6f7fb;
+  --primary-text: #13182b;
+  --secondary-text: #4e566e;
+  --primary-accent: #162044;
+  --primary-dark: #101733;
+  --primary-bright: #24346b;
+  --secondary-accent: #c85c29;
+  --eyebrow-accent: #a8481c;
   --card-background: #ffffff;
-  --card-border: #e2e2f0;
-  --button-background: #ec7438;
-  --button-text: #0f0164;
-  --muted-background: #f1f1f9;
-  --surface-highlight: #ecebfa;
-  --surface-soft: #f7f7fc;
-  --whatsapp-green: #25d366;
-  --whatsapp-ink: #1c9f4f;
-  --status-success: #1e7149;
+  --card-border: #e2e6f0;
+  --button-background: #c85c29;
+  --button-text: #ffffff;
+  --muted-background: #eef0f6;
+  --surface-highlight: #eaedf7;
+  --surface-soft: #f8f9fc;
+  --whatsapp-green: #1f9d55;
+  --whatsapp-ink: #167940;
+  --status-success: #167940;
   --status-error: #b42318;
 
-  --shadow-sm: 0 1px 2px rgba(14, 10, 52, 0.06);
-  --shadow-card: 0 1px 2px rgba(14, 10, 52, 0.04), 0 2px 8px rgba(14, 10, 52, 0.04);
-  --shadow-card-hover: 0 8px 24px rgba(14, 10, 52, 0.08);
-  --shadow-navy: 0 8px 24px rgba(15, 1, 100, 0.16);
-  --shadow-coral: 0 8px 24px rgba(236, 116, 56, 0.18);
-  --shadow-nav: 0 1px 0 0 rgba(14, 10, 52, 0.06), 0 4px 16px rgba(14, 10, 52, 0.04);
+  --shadow-sm: 0 1px 2px rgba(19, 24, 43, 0.05);
+  --shadow-card: 0 1px 3px rgba(19, 24, 43, 0.04);
+  --shadow-card-hover: 0 8px 24px rgba(19, 24, 43, 0.06);
+  --shadow-nav: 0 1px 0 0 rgba(19, 24, 43, 0.06);
 
   --radius-button: 10px;
   --radius-card: 14px;
-  --radius-faq: 24px;
+  --radius-faq: 16px;
 }
 
 .navy-band {
-  background: radial-gradient(80% 120% at 100% 0%, rgba(236, 116, 56, 0.12) 0%, rgba(0, 0, 0, 0) 55%),
-    linear-gradient(180deg, #0f0164 0%, #090042 100%);
+  background-color: #162044;
   color: #ffffff;
 }
 
 .navy-band-flat {
-  background-color: #0f0164;
+  background-color: #101733;
   color: #ffffff;
 }
 
 .navy-hero-grid {
-  background:
-    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
-    radial-gradient(80% 120% at 100% 0%, rgba(236, 116, 56, 0.14) 0%, rgba(0, 0, 0, 0) 60%),
-    linear-gradient(180deg, #0f0164 0%, #090044 100%);
-  background-size: 48px 48px, 48px 48px, 100% 100%, 100% 100%;
+  background-color: #162044;
   color: #ffffff;
 }
 
@@ -63,4 +55,3 @@
   background-color: var(--section-background);
   color: var(--primary-text);
 }
-

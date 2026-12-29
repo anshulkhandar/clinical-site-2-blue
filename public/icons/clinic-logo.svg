@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <circle cx="32" cy="32" r="32" fill="#0f0164"/>
-  <circle cx="32" cy="32" r="28" stroke="#ec7438" stroke-opacity="0.45" stroke-width="1.5"/>
+  <circle cx="32" cy="32" r="32" fill="#162044"/>
+  <circle cx="32" cy="32" r="28" stroke="#c85c29" stroke-opacity="0.5" stroke-width="1.5"/>
   <text x="32" y="38" text-anchor="middle" fill="#ffffff" font-family="Georgia, serif" font-size="22" font-weight="600" letter-spacing="1">AM</text>
 </svg>
-

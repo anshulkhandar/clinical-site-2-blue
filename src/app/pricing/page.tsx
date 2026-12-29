@@ -21,9 +21,9 @@ export default function PricingPage() {
   return (
     <>
       <PageHeroBanner
-        eyebrow="PUBLIC RATE CARD"
+        eyebrow="Public rate card"
         title="Clinic Rate List & Charges"
-        subtitle="Openly published demonstration rates across principal services, facilities, procedures, and investigations in English, मराठी, and हिन्दी."
+        subtitle="Openly published clinic charges across principal services, facilities, procedures, and investigations in English, मराठी, and हिन्दी."
         breadcrumbLabel="Rate List"
       />
 

@@ -11,23 +11,19 @@ import {
   GraduationCap,
   IndianRupee,
   MapPin,
-  Phone,
 } from "lucide-react";
 import { gsap, registerGsapPlugins, useGSAP } from "@/animations/gsap/register";
 import { animateHeroEntrance } from "@/animations/gsap/hero";
-import { buildWhatsAppUrl } from "@/lib/whatsapp/whatsapp-utils";
-import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 import type { ClinicLocation, DoctorData, SiteConfigData } from "@/types/clinic";
 
 const FACT_ICONS = [GraduationCap, Building2, Clock, IndianRupee];
 
 export function HeroSection({
   doctor,
-  site,
   locations,
 }: {
   doctor: DoctorData;
-  site: SiteConfigData;
+  site?: SiteConfigData;
   locations: ClinicLocation[];
 }) {
   const heroRef = useRef<HTMLElement>(null);
@@ -48,11 +44,11 @@ export function HeroSection({
   return (
     <section
       ref={heroRef}
-      className="relative overflow-hidden bg-white border-b border-[#e2e2f0]/70"
+      className="relative overflow-hidden bg-white border-b border-[#e2e6f0]/70"
     >
       {/* Right-hand deep navy panel on desktop matching Doctor Vidya's signature split */}
       <div
-        className="pointer-events-none absolute inset-y-0 right-0 hidden w-[39%] bg-[#0f0164] lg:block"
+        className="pointer-events-none absolute inset-y-0 right-0 hidden w-[39%] navy-band lg:block"
         aria-hidden="true"
       />
 
@@ -62,7 +58,7 @@ export function HeroSection({
           <div className="lg:col-span-7 lg:pr-6">
             {/* Mobile compact portrait + headline pairing */}
             <div className="flex items-center gap-4 lg:hidden mb-4">
-              <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-full border-2 border-[#ecebfa] bg-[#f5f5fb]">
+              <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-full border-2 border-[#eaedf7] bg-[#f6f7fb]">
                 <Image
                   src={doctor.photograph}
                   alt={`${doctor.fullName}, ${doctor.qualifications}`}
@@ -72,10 +68,10 @@ export function HeroSection({
                 />
               </div>
               <div>
-                <span className="eyebrow-label text-[10px]">
+                <span className="eyebrow-label">
                   {doctor.heroEyebrow}
                 </span>
-                <p className="mt-1 text-xs font-medium text-[#4e4c6c]">
+                <p className="mt-1 text-xs font-medium text-[#4e566e]">
                   {doctor.qualifications}
                 </p>
               </div>
@@ -85,49 +81,38 @@ export function HeroSection({
               <span className="eyebrow-label">{doctor.heroEyebrow}</span>
             </div>
 
-            <h1 className="gsap-hero-title font-display text-[2.25rem] leading-[1.1] font-normal tracking-tight text-[#0e0a34] sm:text-5xl lg:text-[3.75rem]">
+            <h1 className="gsap-hero-title font-display text-4xl leading-[1.08] font-medium tracking-tight text-[#13182b] sm:text-5xl lg:text-[3.5rem]">
               {doctor.fullName}
-              <span className="mt-2 block text-[1.5rem] font-normal text-[#4e4c6c] sm:text-[2rem] lg:text-[2.1rem]">
+              <span className="mt-2 block text-[1.4rem] font-normal text-[#4e566e] sm:text-[1.85rem] lg:text-[2rem]">
                 {doctor.speciality}
               </span>
             </h1>
 
-            <p className="gsap-hero-body mt-5 max-w-xl text-base leading-relaxed text-[#4e4c6c] sm:text-[17px]">
+            <p className="gsap-hero-body mt-5 max-w-xl text-base leading-relaxed text-[#4e566e] sm:text-[17px]">
               {doctor.heroDescription}
             </p>
 
             {/* Primary CTAs */}
-            <div className="gsap-hero-ctas mt-7 flex flex-wrap items-center gap-3">
+            <div className="gsap-hero-ctas mt-6 flex flex-wrap items-center gap-3">
               <Link
-                href="/book"
-                className="inline-flex items-center gap-2 rounded-[10px] bg-[#ec7438] px-5 py-3 text-sm font-semibold text-[#0f0164] shadow-[0_8px_24px_rgba(236,116,56,0.2)] transition-all hover:brightness-95"
+                href="/contact"
+                className="inline-flex h-11 items-center gap-2 rounded-[10px] bg-[#c85c29] px-5 text-sm font-medium text-white transition-colors duration-150 hover:bg-[#b55022] active:scale-[0.98]"
               >
-                <Calendar className="h-4 w-4" />
-                <span>Book a Visit</span>
-                <ArrowRight className="h-4 w-4" />
+                <Calendar className="h-4 w-4" strokeWidth={1.5} />
+                <span>Book a visit</span>
+                <ArrowRight className="h-4 w-4" strokeWidth={1.5} />
               </Link>
 
-              <a
-                href={buildWhatsAppUrl()}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-[10px] border border-[#e2e2f0] bg-white px-5 py-3 text-sm font-semibold text-[#0e0a34] shadow-sm transition-colors hover:border-[#25d366] hover:bg-[#f0fdf4]"
+              <Link
+                href="/pricing"
+                className="inline-flex h-11 items-center gap-2 rounded-[10px] border border-[#e2e6f0] bg-white px-5 text-sm font-medium text-[#13182b] transition-colors duration-150 hover:border-[#162044]/40 hover:bg-[#f8f9fc]"
               >
-                <WhatsAppIcon className="h-4 w-4 text-[#1c9f4f]" />
-                <span>WhatsApp the Clinic</span>
-              </a>
-
-              <a
-                href={`tel:${site.contactPhone.replace(/\s+/g, "")}`}
-                className="inline-flex items-center gap-2 px-2 py-2 text-sm font-medium text-[#0e0a34] hover:text-[#0f0164]"
-              >
-                <Phone className="h-4 w-4 text-[#4e4c6c]" />
-                <span>{site.contactPhone}</span>
-              </a>
+                <span>View rate list</span>
+              </Link>
             </div>
 
             {/* Compact 2x2 credentials & OPD blocks */}
-            <div className="mt-8 grid gap-4 border-t border-[#e2e2f0] pt-7 sm:grid-cols-2">
+            <div className="mt-8 grid gap-4 border-t border-[#e2e6f0] pt-7 sm:grid-cols-2">
               {doctor.heroFacts.map((fact, idx) => {
                 const Icon = FACT_ICONS[idx % FACT_ICONS.length];
                 return (
@@ -135,18 +120,18 @@ export function HeroSection({
                     key={fact.label}
                     className="gsap-hero-fact flex items-start gap-3"
                   >
-                    <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-[10px] bg-[#ecebfa] text-[#0f0164]">
-                      <Icon className="h-4 w-4" />
+                    <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-[10px] bg-[#eaedf7] text-[#162044]">
+                      <Icon className="h-4 w-4" strokeWidth={1.5} />
                     </span>
                     <div className="min-w-0">
-                      <p className="text-[11px] font-semibold uppercase tracking-[0.1em] text-[#4e4c6c]">
+                      <p className="text-xs font-medium text-[#4e566e]">
                         {fact.label}
                       </p>
-                      <p className="mt-0.5 text-sm font-semibold text-[#0e0a34]">
+                      <p className="mt-0.5 text-sm font-medium text-[#13182b] tabular-nums">
                         {fact.value}
                       </p>
                       {fact.subvalue && (
-                        <p className="text-xs text-[#4e4c6c]">{fact.subvalue}</p>
+                        <p className="text-xs text-[#4e566e] tabular-nums">{fact.subvalue}</p>
                       )}
                     </div>
                   </div>
@@ -158,7 +143,7 @@ export function HeroSection({
           {/* Right Column: Doctor Portrait & Overlapping Clinic Quick Cards */}
           <div className="lg:col-span-5 relative">
             <div className="gsap-hero-portrait relative mx-auto max-w-md lg:max-w-none">
-              <div className="relative aspect-[4/4.6] w-full overflow-hidden rounded-[18px] border-2 border-white/80 bg-[#ecebfa] shadow-[0_16px_40px_rgba(14,10,52,0.18)]">
+              <div className="relative aspect-[4/4.6] w-full overflow-hidden rounded-[16px] border border-white/80 bg-[#eaedf7] shadow-[0_8px_24px_rgba(19,24,43,0.14)]">
                 <Image
                   src={doctor.photograph}
                   alt={`${doctor.fullName} — ${doctor.qualifications}`}
@@ -168,19 +153,18 @@ export function HeroSection({
                 />
               </div>
 
-              {/* Overlapping Location Quick Cards matching Doctor Vidya's right column */}
-              <div className="relative z-10 -mt-10 mx-3 space-y-2.5 sm:mx-5">
+              <div className="relative z-10 -mt-10 mx-3 space-y-2 sm:mx-5">
                 {locations.map((loc) => (
                   <div
                     key={loc.id}
-                    className="gsap-hero-clinic-card rounded-[14px] border border-[#e2e2f0] bg-white p-3.5 shadow-[0_8px_24px_rgba(14,10,52,0.08)]"
+                    className="rounded-[12px] border border-[#e2e6f0] bg-white p-4 shadow-[0_8px_24px_rgba(19,24,43,0.08)]"
                   >
                     <div className="flex items-start justify-between gap-3">
                       <div>
-                        <p className="font-display text-[15px] font-semibold text-[#0e0a34]">
+                        <p className="font-display text-sm font-medium text-[#13182b]">
                           {loc.name}
                         </p>
-                        <p className="mt-0.5 text-xs text-[#4e4c6c]">
+                        <p className="mt-0.5 text-xs text-[#4e566e]">
                           {loc.address} · {loc.landmark}
                         </p>
                       </div>
@@ -188,9 +172,9 @@ export function HeroSection({
                         href={loc.directionsUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex shrink-0 items-center gap-1 rounded-full bg-[#0f0164] px-3 py-1.5 text-[11px] font-semibold text-white transition-colors hover:bg-[#2a1c9a]"
+                        className="inline-flex shrink-0 items-center gap-1 rounded-full bg-[#162044] px-3 py-1.5 text-xs font-medium text-white transition-colors hover:bg-[#24346b]"
                       >
-                        <MapPin className="h-3 w-3 text-[#ec7438]" />
+                        <MapPin className="h-3.5 w-3.5 text-[#f0a17b]" strokeWidth={1.5} />
                         <span>Directions</span>
                       </a>
                     </div>

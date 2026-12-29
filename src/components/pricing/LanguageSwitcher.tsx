@@ -15,7 +15,7 @@ export function LanguageSwitcher({
 
   return (
     <div
-      className="inline-flex rounded-[10px] border border-[#e2e2f0] bg-[#f7f7fc] p-1"
+      className="inline-flex rounded-[10px] border border-[#e2e6f0] bg-[#f8f9fc] p-1"
       role="group"
       aria-label="Rate list language selector"
     >
@@ -27,10 +27,10 @@ export function LanguageSwitcher({
             type="button"
             onClick={() => onChange(code)}
             aria-pressed={active}
-            className={`rounded-[8px] px-3.5 py-1.5 text-xs font-semibold transition-all sm:text-sm ${
+            className={`rounded-[8px] px-3.5 py-1.5 text-xs font-medium transition-colors duration-150 sm:text-sm ${
               active
-                ? "bg-[#0f0164] text-white shadow-sm"
-                : "text-[#4e4c6c] hover:text-[#0e0a34]"
+                ? "bg-[#162044] text-white shadow-sm"
+                : "text-[#4e566e] hover:text-[#13182b]"
             } ${code !== "en" ? "font-devanagari" : ""}`}
           >
             {labels[code]}

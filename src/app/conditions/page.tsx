@@ -14,9 +14,9 @@ export default function ConditionsPage() {
   return (
     <>
       <PageHeroBanner
-        eyebrow="INTERNAL MEDICINE SCOPE"
+        eyebrow="Internal medicine scope"
         title="Conditions Treated"
-        subtitle="Browse 20+ adult acute and chronic medical conditions evaluated at Mehta Internal Medicine Clinic (Demo)."
+        subtitle="Browse 20+ adult acute and chronic medical conditions evaluated at Mehta Internal Medicine Clinic."
         breadcrumbLabel="Conditions"
       />
 

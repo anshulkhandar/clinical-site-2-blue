@@ -2,26 +2,20 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Calendar, Phone, X } from "lucide-react";
+import { Calendar, X } from "lucide-react";
 import type { NavItem } from "@/types/clinic";
-import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
-import { buildWhatsAppUrl } from "@/lib/whatsapp/whatsapp-utils";
 
 export function MobileNavigation({
   isOpen,
   onClose,
   items,
   bookLabel,
-  whatsappLabel,
-  phone,
   clinicName,
 }: {
   isOpen: boolean;
   onClose: () => void;
   items: NavItem[];
   bookLabel: string;
-  whatsappLabel: string;
-  phone: string;
   clinicName: string;
 }) {
   const pathname = usePathname();
@@ -35,19 +29,19 @@ export function MobileNavigation({
       aria-label="Mobile navigation menu"
     >
       <div
-        className="fixed inset-0 bg-[#0e0a34]/45 backdrop-blur-[2px]"
+        className="fixed inset-0 bg-[#13182b]/45 backdrop-blur-[2px]"
         onClick={onClose}
         aria-hidden="true"
       />
       <div className="fixed inset-y-0 right-0 flex w-full max-w-xs flex-col bg-white shadow-2xl">
-        <div className="flex items-center justify-between border-b border-[#e2e2f0] px-5 py-4">
-          <span className="font-display text-base font-semibold text-[#0e0a34]">
+        <div className="flex items-center justify-between border-b border-[#e2e6f0] px-5 py-4">
+          <span className="font-display text-base font-semibold text-[#13182b]">
             {clinicName}
           </span>
           <button
             type="button"
             onClick={onClose}
-            className="rounded-lg p-2 text-[#4e4c6c] hover:bg-[#f5f5fb] hover:text-[#0e0a34]"
+            className="rounded-lg p-2 text-[#4e566e] hover:bg-[#f6f7fb] hover:text-[#13182b]"
             aria-label="Close menu"
           >
             <X className="h-5 w-5" />
@@ -56,30 +50,22 @@ export function MobileNavigation({
 
         <nav className="flex-1 overflow-y-auto px-4 py-4">
           <ul className="space-y-1">
-            <li>
-              <Link
-                href="/"
-                onClick={onClose}
-                className={`block rounded-[10px] px-3.5 py-2.5 text-sm font-medium transition-colors ${
-                  pathname === "/"
-                    ? "bg-[#ecebfa] text-[#0f0164]"
-                    : "text-[#0e0a34] hover:bg-[#f5f5fb]"
-                }`}
-              >
-                Home
-              </Link>
-            </li>
             {items.map((item) => {
-              const active = !item.href.startsWith("/#") && pathname.startsWith(item.href);
+              const active =
+                !item.href.startsWith("/#") &&
+                (item.href === "/"
+                  ? pathname === "/"
+                  : pathname === item.href || pathname.startsWith(`${item.href}/`));
               return (
                 <li key={item.href}>
                   <Link
                     href={item.href}
                     onClick={onClose}
-                    className={`block rounded-[10px] px-3.5 py-2.5 text-sm font-medium transition-colors ${
+                    aria-current={active ? "page" : undefined}
+                    className={`block rounded-[10px] px-3.5 py-2.5 text-sm transition-colors ${
                       active
-                        ? "bg-[#ecebfa] text-[#0f0164]"
-                        : "text-[#0e0a34] hover:bg-[#f5f5fb]"
+                        ? "bg-[#eaedf7] font-semibold text-[#162044]"
+                        : "font-medium text-[#13182b] hover:bg-[#f6f7fb]"
                     }`}
                   >
                     {item.label}
@@ -90,36 +76,17 @@ export function MobileNavigation({
           </ul>
         </nav>
 
-        <div className="space-y-2.5 border-t border-[#e2e2f0] bg-[#f7f7fc] p-4">
+        <div className="border-t border-[#e2e6f0] bg-[#f8f9fc] p-4">
           <Link
-            href="/book"
+            href="/contact"
             onClick={onClose}
-            className="flex w-full items-center justify-center gap-2 rounded-[10px] bg-[#ec7438] px-4 py-2.5 text-sm font-semibold text-[#0f0164] transition-opacity hover:opacity-95"
+            className="flex w-full items-center justify-center gap-2 rounded-[10px] bg-[#c85c29] px-4 py-2.5 text-sm font-semibold text-white transition-opacity hover:opacity-95"
           >
             <Calendar className="h-4 w-4" />
             {bookLabel}
           </Link>
-          <div className="grid grid-cols-2 gap-2">
-            <a
-              href={buildWhatsAppUrl()}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center justify-center gap-1.5 rounded-[10px] border border-[#e2e2f0] bg-white px-3 py-2 text-xs font-semibold text-[#1c9f4f]"
-            >
-              <WhatsAppIcon className="h-4 w-4" />
-              {whatsappLabel}
-            </a>
-            <a
-              href={`tel:${phone.replace(/\s+/g, "")}`}
-              className="flex items-center justify-center gap-1.5 rounded-[10px] border border-[#e2e2f0] bg-white px-3 py-2 text-xs font-semibold text-[#0e0a34]"
-            >
-              <Phone className="h-3.5 w-3.5" />
-              Call Desk
-            </a>
-          </div>
         </div>
       </div>
     </div>
   );
 }
-

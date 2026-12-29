@@ -3,7 +3,7 @@
   "locations": [
     {
       "id": "baner-main",
-      "label": "MAIN CLINIC (DEMO)",
+      "label": "Main clinic",
       "name": "Mehta Internal Medicine Clinic",
       "shortName": "Mehta Clinic, Baner",
       "address": "Suite 204, Emerald Plaza, High Street Road, Baner",
@@ -17,7 +17,7 @@
     },
     {
       "id": "aundh-visiting",
-      "label": "VISITING CONSULTANT (DEMO)",
+      "label": "Visiting consultant",
       "name": "Aundh Diagnostics & Polyclinic",
       "shortName": "Aundh Polyclinic, Pune",
       "address": "1st Floor, Parihar Square, ITI Road, Aundh",

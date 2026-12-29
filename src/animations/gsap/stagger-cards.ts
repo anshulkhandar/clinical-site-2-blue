@@ -4,22 +4,36 @@ export function animateStaggerCards(scope: HTMLElement, selector = ".gsap-stagge
   registerGsapPlugins();
   if (prefersReducedMotion()) return;
 
-  const cards = gsap.utils.toArray<HTMLElement>(selector, scope);
-  if (!cards.length) return;
+  const allCards = gsap.utils.toArray<HTMLElement>(selector, scope);
+  if (!allCards.length) return;
 
-  ScrollTrigger.batch(cards, {
-    start: "top 84%",
+  const foldThreshold = window.innerHeight * 0.94;
+  const belowFold: HTMLElement[] = [];
+
+  allCards.forEach((card) => {
+    if (card.getBoundingClientRect().top <= foldThreshold) {
+      gsap.set(card, { opacity: 1, y: 0 });
+    } else {
+      gsap.set(card, { opacity: 0, y: 18 });
+      belowFold.push(card);
+    }
+  });
+
+  if (!belowFold.length) return;
+
+  ScrollTrigger.batch(belowFold, {
+    start: "top 90%",
     once: true,
     onEnter: (batch) => {
-      gsap.from(batch, {
-        opacity: 0,
-        y: 20,
-        duration: 0.65,
-        stagger: 0.09,
+      gsap.to(batch, {
+        opacity: 1,
+        y: 0,
+        duration: 0.5,
+        stagger: 0.06,
         ease: "power2.out",
+        overwrite: "auto",
         clearProps: "transform,opacity",
       });
     },
   });
 }
-

@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" fill="none">
-  <defs><linearGradient id="g1" x1="0" y1="0" x2="360" y2="640" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#0f0164"/><stop offset="100%" stop-color="#2a1c9a"/></linearGradient></defs>
+  <defs><linearGradient id="g1" x1="0" y1="0" x2="360" y2="640" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#162044"/><stop offset="100%" stop-color="#24346b"/></linearGradient></defs>
   <rect width="360" height="640" fill="url(#g1)"/>
-  <circle cx="290" cy="110" r="95" fill="#ec7438" fill-opacity="0.18"/>
-  <circle cx="70" cy="520" r="110" fill="#ecebfa" fill-opacity="0.08"/>
+  <circle cx="290" cy="110" r="95" fill="#c85c29" fill-opacity="0.18"/>
+  <circle cx="70" cy="520" r="110" fill="#eaedf7" fill-opacity="0.08"/>
   <rect x="40" y="180" width="280" height="190" rx="18" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.22"/>
-  <path d="M90 295L140 295L162 245L188 320L212 270L270 270" stroke="#ec7438" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="40" y="90" fill="#ec7438" font-family="sans-serif" font-size="13" font-weight="700" letter-spacing="2">DIABETES CARE</text>
+  <path d="M90 295L140 295L162 245L188 320L212 270L270 270" stroke="#c85c29" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="40" y="90" fill="#c85c29" font-family="sans-serif" font-size="13" font-weight="700" letter-spacing="2">DIABETES CARE</text>
   <text x="40" y="430" fill="#ffffff" font-family="Georgia, serif" font-size="26" font-weight="600">Understanding</text>
   <text x="40" y="464" fill="#ffffff" font-family="Georgia, serif" font-size="26" font-weight="600">HbA1c vs Fasting</text>
-  <text x="40" y="498" fill="#ecebfa" font-family="sans-serif" font-size="14">Dr. Aarav Mehta · 01:15</text>
+  <text x="40" y="498" fill="#eaedf7" font-family="sans-serif" font-size="14">Dr. Aarav Mehta · 01:15</text>
 </svg>
 

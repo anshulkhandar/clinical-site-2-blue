@@ -28,10 +28,10 @@ export function PricingTabs({
             role="tab"
             aria-selected={active}
             onClick={() => onSelect(cat.id)}
-            className={`rounded-full border px-4 py-2 text-xs font-semibold transition-all sm:text-sm ${
+            className={`rounded-full border px-4 py-2 text-xs font-medium transition-colors duration-150 sm:text-sm ${
               active
-                ? "border-[#0f0164] bg-[#0f0164] text-white shadow-sm"
-                : "border-[#e2e2f0] bg-white text-[#4e4c6c] hover:border-[#0f0164]/40 hover:text-[#0e0a34]"
+                ? "border-[#162044] bg-[#162044] text-white shadow-sm"
+                : "border-[#e2e6f0] bg-white text-[#4e566e] hover:border-[#162044]/40 hover:text-[#13182b]"
             } ${language !== "en" ? "font-devanagari" : ""}`}
           >
             {cat.label[language]}

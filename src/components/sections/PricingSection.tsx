@@ -4,7 +4,6 @@ import { useState } from "react";
 import Link from "next/link";
 import { ArrowRight, CalendarDays } from "lucide-react";
 import { useLanguage } from "@/hooks/useLanguage";
-import { DemoNotice } from "@/components/ui/DemoNotice";
 import { LanguageSwitcher } from "@/components/pricing/LanguageSwitcher";
 import { PricingTabs } from "@/components/pricing/PricingTabs";
 import { PricingTable } from "@/components/pricing/PricingTable";
@@ -14,7 +13,7 @@ import type { ClinicRegistrationData, RateCategory, RateListData, SiteConfigData
 
 const SECTION_COPY = {
   en: {
-    eyebrow: "TRANSPARENT CHARGES",
+    eyebrow: "Transparent charges",
     title: "Public Clinic Rate List",
     subtitle:
       "Ordinary standard charges for principal medical services, clinic facilities, procedures, and investigations.",
@@ -66,20 +65,17 @@ export function PricingSection({
       className={`section-padding bg-white ${fontClass}`}
     >
       <div className="container-clinic">
-        <div className="gsap-reveal flex flex-col justify-between gap-6 border-b border-[#e2e2f0] pb-7 lg:flex-row lg:items-end">
+        <div className="gsap-reveal flex flex-col justify-between gap-6 border-b border-[#e2e6f0] pb-7 lg:flex-row lg:items-end">
           <div className="max-w-2xl">
             <span className="eyebrow-label">{copy.eyebrow}</span>
-            <h2 className="font-display mt-2.5 text-3xl font-medium tracking-tight text-[#0e0a34] sm:text-[2.5rem]">
+            <h2 className="font-display mt-2.5 text-3xl font-medium tracking-tight text-[#13182b] sm:text-[2.5rem]">
               {copy.title}
             </h2>
-            <p className="mt-2.5 text-base text-[#4e4c6c]">{copy.subtitle}</p>
+            <p className="mt-2.5 text-base text-[#4e566e]">{copy.subtitle}</p>
             <div className="mt-4 flex flex-wrap items-center gap-3">
-              {rateList.demoMode && (
-                <DemoNotice text="Sample demonstration rates — replace with clinic-verified schedule." />
-              )}
-              <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#4e4c6c]">
-                <CalendarDays className="h-3.5 w-3.5 text-[#0f0164]" />
-                {copy.updated} <strong className="text-[#0e0a34]">{rateList.lastUpdated}</strong>
+              <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#4e566e]">
+                <CalendarDays className="h-3.5 w-3.5 text-[#162044]" />
+                {copy.updated} <strong className="text-[#13182b]">{rateList.lastUpdated}</strong>
               </span>
             </div>
           </div>
@@ -109,7 +105,7 @@ export function PricingSection({
           {!isStandalonePage && (
             <Link
               href="/pricing"
-              className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0f0164] hover:text-[#2a1c9a] sm:text-sm"
+              className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#162044] hover:text-[#24346b] sm:text-sm"
             >
               <span>{copy.fullPageLink}</span>
               <ArrowRight className="h-4 w-4" />

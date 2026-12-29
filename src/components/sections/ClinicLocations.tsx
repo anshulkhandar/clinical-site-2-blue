@@ -25,24 +25,24 @@ function LocationCard({
   );
 
   return (
-    <article className="gsap-stagger-card flex flex-col justify-between rounded-[14px] border border-[#e2e2f0] bg-white p-6 shadow-[0_1px_2px_rgba(14,10,52,0.04)]">
+    <article className="gsap-stagger-card flex flex-col justify-between rounded-[14px] border border-[#e2e6f0] bg-white p-6 shadow-[0_1px_2px_rgba(14,10,52,0.04)]">
       <div>
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.12em] text-[#4e4c6c]">
-            <MapPin className="h-3.5 w-3.5 text-[#0f0164]" />
+          <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#4e566e]">
+            <MapPin className="h-3.5 w-3.5 text-[#162044]" strokeWidth={1.5} />
             {location.label}
           </span>
           {openStatus && (
             <span
               className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[11px] font-semibold ${
                 openStatus.isOpen
-                  ? "bg-[#ecfdf3] text-[#1e7149]"
-                  : "bg-[#f5f5fb] text-[#4e4c6c]"
+                  ? "bg-[#ecfdf3] text-[#167940]"
+                  : "bg-[#f6f7fb] text-[#4e566e]"
               }`}
             >
               <span
                 className={`h-1.5 w-1.5 rounded-full ${
-                  openStatus.isOpen ? "bg-[#1e7149]" : "bg-[#b24c14]"
+                  openStatus.isOpen ? "bg-[#167940]" : "bg-[#a8481c]"
                 }`}
               />
               {openStatus.statusLabel} · {openStatus.detailLabel}
@@ -50,28 +50,28 @@ function LocationCard({
           )}
         </div>
 
-        <h3 className="font-display mt-3 text-2xl font-medium text-[#0e0a34]">
+        <h3 className="font-display mt-3 text-2xl font-medium text-[#13182b]">
           {location.name}
         </h3>
 
-        <p className="mt-2 text-sm leading-relaxed text-[#4e4c6c]">
+        <p className="mt-2 text-sm leading-relaxed text-[#4e566e]">
           {location.address}
           <br />
           {location.landmark} · {location.cityPin}
         </p>
 
-        <div className="mt-4 space-y-2 border-t border-[#f1f1f9] pt-4 text-sm text-[#0e0a34]">
+        <div className="mt-4 space-y-2 border-t border-[#eef0f6] pt-4 text-sm text-[#13182b]">
           <p className="flex items-start gap-2.5">
-            <Clock className="mt-0.5 h-4 w-4 shrink-0 text-[#0f0164]" />
+            <Clock className="mt-0.5 h-4 w-4 shrink-0 text-[#162044]" />
             <span>
               <strong>{location.opdDaysSummary}</strong> — {location.hoursSummary} (IST)
             </span>
           </p>
           <p className="flex items-center gap-2.5">
-            <Phone className="h-4 w-4 shrink-0 text-[#0f0164]" />
+            <Phone className="h-4 w-4 shrink-0 text-[#162044]" />
             <a
               href={`tel:${location.phone.replace(/\s+/g, "")}`}
-              className="hover:text-[#0f0164] hover:underline"
+              className="hover:text-[#162044] hover:underline"
             >
               {location.phone}
             </a>
@@ -79,7 +79,7 @@ function LocationCard({
         </div>
 
         {showMap && (
-          <div className="mt-4 overflow-hidden rounded-[12px] border border-[#e2e2f0]">
+          <div className="mt-4 overflow-hidden rounded-[12px] border border-[#e2e6f0]">
             <iframe
               title={`Map for ${location.name}`}
               src={location.mapEmbedUrl}
@@ -96,15 +96,15 @@ function LocationCard({
           href={location.directionsUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center justify-center gap-1.5 rounded-[10px] bg-[#0f0164] px-4 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-[#2a1c9a] sm:text-sm"
+          className="inline-flex items-center justify-center gap-1.5 rounded-[10px] bg-[#162044] px-4 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-[#24346b] sm:text-sm"
         >
-          <MapPin className="h-4 w-4 text-[#ec7438]" />
+          <MapPin className="h-4 w-4 text-[#c85c29]" />
           <span>Get Directions</span>
         </a>
 
         <Link
-          href={`/book?location=${location.id}`}
-          className="inline-flex items-center justify-center gap-1.5 rounded-[10px] bg-[#ec7438] px-4 py-2.5 text-xs font-semibold text-[#0f0164] transition-all hover:brightness-95 sm:text-sm"
+          href={`/contact?location=${location.id}`}
+          className="inline-flex items-center justify-center gap-1.5 rounded-[10px] bg-[#c85c29] px-4 py-2.5 text-xs font-medium text-white transition-colors duration-150 hover:bg-[#b55022] sm:text-sm"
         >
           <Calendar className="h-4 w-4" />
           <span>Book at this Clinic</span>
@@ -113,7 +113,7 @@ function LocationCard({
         <button
           type="button"
           onClick={() => setShowMap((prev) => !prev)}
-          className="inline-flex items-center justify-center rounded-[10px] border border-[#e2e2f0] bg-[#f7f7fc] px-3.5 py-2.5 text-xs font-semibold text-[#0e0a34] hover:border-[#0f0164]"
+          className="inline-flex items-center justify-center rounded-[10px] border border-[#e2e6f0] bg-[#f8f9fc] px-3.5 py-2.5 text-xs font-semibold text-[#13182b] hover:border-[#162044]"
         >
           {showMap ? "Hide Map" : "Preview Map"}
         </button>
@@ -132,14 +132,14 @@ export function ClinicLocations({
   sundayNote: string;
 }) {
   return (
-    <section id="locations" className="section-padding bg-white border-t border-[#e2e2f0]/70">
+    <section id="locations" className="section-padding bg-white border-t border-[#e2e6f0]/70">
       <div className="container-clinic">
         <div className="gsap-reveal max-w-2xl">
-          <span className="eyebrow-label">WHERE TO FIND US</span>
-          <h2 className="font-display mt-2.5 text-3xl font-medium tracking-tight text-[#0e0a34] sm:text-[2.5rem]">
+          <span className="eyebrow-label">Where to find us</span>
+          <h2 className="font-display mt-2.5 text-3xl font-medium tracking-tight text-[#13182b] sm:text-[2.5rem]">
             Clinic locations
           </h2>
-          <p className="mt-2 text-sm text-[#4e4c6c]">{sundayNote}</p>
+          <p className="mt-2 text-sm text-[#4e566e]">{sundayNote}</p>
         </div>
 
         <div className="mt-8 grid gap-6 lg:grid-cols-2">

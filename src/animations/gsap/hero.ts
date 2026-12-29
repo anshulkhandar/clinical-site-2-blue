@@ -3,7 +3,7 @@ import { gsap, prefersReducedMotion } from "./register";
 export function animateHeroEntrance(container: HTMLElement) {
   if (prefersReducedMotion()) return;
 
-  const tl = gsap.timeline({ defaults: { ease: "power2.out" } });
+  const tl = gsap.timeline({ defaults: { ease: "power2.out", overwrite: "auto" } });
 
   const eyebrow = container.querySelector(".gsap-hero-eyebrow");
   const title = container.querySelector(".gsap-hero-title");
@@ -11,30 +11,30 @@ export function animateHeroEntrance(container: HTMLElement) {
   const ctas = container.querySelector(".gsap-hero-ctas");
   const facts = container.querySelectorAll(".gsap-hero-fact");
   const portrait = container.querySelector(".gsap-hero-portrait");
-  const cards = container.querySelectorAll(".gsap-hero-clinic-card");
 
-  if (eyebrow) tl.from(eyebrow, { opacity: 0, y: 14, duration: 0.45, clearProps: "transform,opacity" });
-  if (title) tl.from(title, { opacity: 0, y: 20, duration: 0.65, clearProps: "transform,opacity" }, "-=0.25");
-  if (body) tl.from(body, { opacity: 0, y: 16, duration: 0.55, clearProps: "transform,opacity" }, "-=0.35");
-  if (ctas) tl.from(ctas, { opacity: 0, y: 16, duration: 0.5, clearProps: "transform,opacity" }, "-=0.3");
+  if (eyebrow) {
+    tl.fromTo(eyebrow, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.35, clearProps: "transform,opacity" });
+  }
+  if (title) {
+    tl.fromTo(title, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.48, clearProps: "transform,opacity" }, "-=0.2");
+  }
+  if (body) {
+    tl.fromTo(body, { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.42, clearProps: "transform,opacity" }, "-=0.28");
+  }
+  if (ctas) {
+    tl.fromTo(ctas, { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.4, clearProps: "transform,opacity" }, "-=0.24");
+  }
   if (portrait) {
-    tl.from(portrait, { opacity: 0, y: 22, scale: 0.98, duration: 0.75, clearProps: "transform,opacity" }, "-=0.45");
+    tl.fromTo(portrait, { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.55, clearProps: "transform,opacity" }, "-=0.35");
   }
   if (facts.length) {
-    tl.from(
+    tl.fromTo(
       facts,
-      { opacity: 0, y: 14, stagger: 0.08, duration: 0.5, clearProps: "transform,opacity" },
-      "-=0.4"
-    );
-  }
-  if (cards.length) {
-    tl.from(
-      cards,
-      { opacity: 0, y: 18, stagger: 0.1, duration: 0.55, clearProps: "transform,opacity" },
-      "-=0.35"
+      { opacity: 0, y: 10 },
+      { opacity: 1, y: 0, stagger: 0.06, duration: 0.38, clearProps: "transform,opacity" },
+      "-=0.3"
     );
   }
 
   return tl;
 }
-

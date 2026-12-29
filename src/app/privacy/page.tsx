@@ -13,7 +13,7 @@ export default function PrivacyPage() {
   return (
     <>
       <PageHeroBanner
-        eyebrow="LEGAL & PRIVACY"
+        eyebrow="Legal & privacy"
         title={privacy.title}
         subtitle={`Last updated: ${privacy.lastUpdated}`}
         breadcrumbLabel="Privacy Policy"
@@ -21,16 +21,16 @@ export default function PrivacyPage() {
 
       <section className="section-padding bg-white">
         <div className="container-clinic max-w-3xl space-y-6">
-          <p className="rounded-[12px] border border-[#e2e2f0] bg-[#f7f7fc] p-5 text-sm leading-relaxed text-[#4e4c6c]">
+          <p className="rounded-[12px] border border-[#e2e6f0] bg-[#f8f9fc] p-5 text-sm leading-relaxed text-[#4e566e]">
             {privacy.intro}
           </p>
 
           {privacy.sections.map((sec) => (
             <div key={sec.heading} className="space-y-2">
-              <h2 className="font-display text-xl font-medium text-[#0e0a34]">
+              <h2 className="font-display text-xl font-medium text-[#13182b]">
                 {sec.heading}
               </h2>
-              <p className="text-sm leading-relaxed text-[#4e4c6c]">{sec.body}</p>
+              <p className="text-sm leading-relaxed text-[#4e566e]">{sec.body}</p>
             </div>
           ))}
         </div>

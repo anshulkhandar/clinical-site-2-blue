@@ -47,12 +47,12 @@ export default async function ArticleDetailPage({
           <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
             <Link
               href="/articles"
-              className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0f0164] hover:underline"
+              className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#162044] hover:underline"
             >
               <ArrowLeft className="h-4 w-4" />
               <span>All health articles</span>
             </Link>
-            <div className="flex items-center gap-4 text-xs text-[#4e4c6c]">
+            <div className="flex items-center gap-4 text-xs text-[#4e566e]">
               <span>Published: {article.publishedDate}</span>
               <span className="inline-flex items-center gap-1">
                 <Clock className="h-3.5 w-3.5" />
@@ -61,7 +61,7 @@ export default async function ArticleDetailPage({
             </div>
           </div>
 
-          <div className="relative mb-8 aspect-[16/9] overflow-hidden rounded-[16px] border border-[#e2e2f0]">
+          <div className="relative mb-8 aspect-[16/9] overflow-hidden rounded-[16px] border border-[#e2e6f0]">
             <Image
               src={article.image}
               alt={article.title}
@@ -73,41 +73,41 @@ export default async function ArticleDetailPage({
           <div className="space-y-7">
             {article.sections.map((sec) => (
               <section key={sec.heading}>
-                <h2 className="font-display text-2xl font-medium text-[#0e0a34]">
+                <h2 className="font-display text-2xl font-medium text-[#13182b]">
                   {sec.heading}
                 </h2>
-                <p className="mt-2.5 text-base leading-relaxed text-[#4e4c6c]">
+                <p className="mt-2.5 text-base leading-relaxed text-[#4e566e]">
                   {sec.body}
                 </p>
               </section>
             ))}
 
-            <div className="rounded-[14px] border border-[#e2e2f0] bg-[#f7f7fc] p-6">
-              <h2 className="font-display text-xl font-medium text-[#0e0a34]">
+            <div className="rounded-[14px] border border-[#e2e6f0] bg-[#f8f9fc] p-6">
+              <h2 className="font-display text-xl font-medium text-[#13182b]">
                 Key Takeaways
               </h2>
-              <ul className="mt-3 space-y-2.5 text-sm text-[#0e0a34]">
+              <ul className="mt-3 space-y-2.5 text-sm text-[#13182b]">
                 {article.keyTakeaways.map((tip) => (
                   <li key={tip} className="flex items-start gap-2.5">
-                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#1e7149]" />
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#167940]" />
                     <span>{tip}</span>
                   </li>
                 ))}
               </ul>
             </div>
 
-            <div className="flex flex-wrap items-center justify-between gap-4 rounded-[14px] border border-[#e2e2f0] bg-[#ecebfa]/60 p-6">
+            <div className="flex flex-wrap items-center justify-between gap-4 rounded-[14px] border border-[#e2e6f0] bg-[#eaedf7]/60 p-6">
               <div>
-                <p className="font-display text-lg font-medium text-[#0e0a34]">
+                <p className="font-display text-lg font-medium text-[#13182b]">
                   Have questions about your own health reports?
                 </p>
-                <p className="text-xs text-[#4e4c6c]">
+                <p className="text-xs text-[#4e566e]">
                   Educational article only — schedule a personal physician consultation for individual advice.
                 </p>
               </div>
               <Link
-                href="/book"
-                className="inline-flex items-center gap-2 rounded-[10px] bg-[#ec7438] px-4 py-2.5 text-sm font-semibold text-[#0f0164]"
+                href="/contact"
+                className="inline-flex items-center gap-2 rounded-[10px] bg-[#c85c29] px-4 py-2.5 text-sm font-semibold text-white"
               >
                 <Calendar className="h-4 w-4" />
                 <span>Book Appointment</span>

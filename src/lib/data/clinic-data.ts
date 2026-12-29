@@ -11,7 +11,6 @@ import healthTipsData from "@/data/demo-clinic/health-tips.json";
 import articlesData from "@/data/demo-clinic/articles.json";
 import locationsData from "@/data/demo-clinic/locations.json";
 import openingHoursData from "@/data/demo-clinic/opening-hours.json";
-import bookingData from "@/data/demo-clinic/booking.json";
 import contactData from "@/data/demo-clinic/contact.json";
 import faqsData from "@/data/demo-clinic/faqs.json";
 import privacyData from "@/data/demo-clinic/privacy.json";
@@ -60,7 +59,6 @@ export const getArticleBySlug = (slug: string) =>
   (articlesData.articles as HealthArticle[]).find((a) => a.slug === slug);
 export const getLocationsData = () => locationsData.locations as ClinicLocation[];
 export const getOpeningHoursData = () => openingHoursData as OpeningHoursData;
-export const getBookingData = () => bookingData;
 export const getContactData = () => contactData;
 export const getServicesData = () => servicesData;
 export const getFaqsData = () => faqsData.faqs as FaqItem[];

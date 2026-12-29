@@ -8,25 +8,30 @@ export function Navigation({ items }: { items: NavItem[] }) {
   const pathname = usePathname();
 
   return (
-    <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-5">
+    <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-6">
       {items.map((item) => {
         const isHash = item.href.startsWith("/#");
-        const isActive = !isHash && (pathname === item.href || (item.href !== "/" && pathname.startsWith(item.href)));
+        const isActive =
+          !isHash &&
+          (item.href === "/"
+            ? pathname === "/"
+            : pathname === item.href || pathname.startsWith(`${item.href}/`));
 
         return (
           <Link
             key={item.href}
             href={item.href}
-            className={`relative py-1 text-[13.5px] font-medium transition-colors whitespace-nowrap ${
+            aria-current={isActive ? "page" : undefined}
+            className={`relative py-1.5 text-[13.5px] transition-colors whitespace-nowrap ${
               isActive
-                ? "text-[#0e0a34]"
-                : "text-[#4e4c6c] hover:text-[#0f0164]"
+                ? "font-semibold text-[#13182b]"
+                : "font-medium text-[#4e566e] hover:text-[#162044]"
             }`}
           >
             {item.label}
             {isActive && (
               <span
-                className="absolute inset-x-0 -bottom-0.5 h-[2px] rounded-full bg-[#ec7438]"
+                className="absolute inset-x-0 -bottom-0.5 h-[2.5px] rounded-full bg-[#c85c29]"
                 aria-hidden="true"
               />
             )}
@@ -36,4 +41,3 @@ export function Navigation({ items }: { items: NavItem[] }) {
     </nav>
   );
 }
-

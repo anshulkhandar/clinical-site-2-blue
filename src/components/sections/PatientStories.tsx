@@ -3,7 +3,6 @@
 import { useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, Star } from "lucide-react";
 import { animateCarouselSlide } from "@/animations/gsap/carousel";
-import { DemoNotice } from "@/components/ui/DemoNotice";
 import type { ReviewsData } from "@/types/clinic";
 
 export function PatientStories({ data }: { data: ReviewsData }) {
@@ -24,17 +23,10 @@ export function PatientStories({ data }: { data: ReviewsData }) {
     <section id="reviews" className="section-padding navy-band overflow-hidden">
       <div className="container-clinic">
         <div className="gsap-reveal flex flex-col items-center text-center">
-          <span className="eyebrow-label eyebrow-label-light">PATIENT STORIES · SAMPLE</span>
+          <span className="eyebrow-label eyebrow-label-light">Patient stories</span>
           <h2 className="font-display mt-3 text-3xl font-medium tracking-tight text-white sm:text-[2.5rem]">
             What Patients Appreciate
           </h2>
-          <div className="mt-3">
-            <DemoNotice
-              label="SAMPLE"
-              text="Fictional demonstration reviews — do not represent live verified patient testimonials."
-              tone="dark"
-            />
-          </div>
         </div>
 
         <div
@@ -58,39 +50,39 @@ export function PatientStories({ data }: { data: ReviewsData }) {
             {visibleReviews.map((rev, idx) => (
               <article
                 key={`${rev.id}-${idx}`}
-                className={`flex flex-col justify-between rounded-[14px] border border-[#e2e2f0] bg-white p-6 text-[#0e0a34] shadow-[0_8px_24px_rgba(14,10,52,0.16)] ${
+                className={`flex flex-col justify-between rounded-[14px] border border-[#e2e6f0] bg-white p-6 text-[#13182b] shadow-[0_8px_24px_rgba(14,10,52,0.16)] ${
                   idx > 0 ? "hidden md:flex" : "flex"
                 }`}
               >
                 <div>
                   <div className="flex items-center justify-between gap-3">
                     <div className="flex items-center gap-3">
-                      <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#ecebfa] font-display text-sm font-semibold text-[#0f0164]">
+                      <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#eaedf7] font-display text-sm font-semibold text-[#162044]">
                         {rev.initials}
                       </span>
                       <div>
-                        <p className="text-sm font-semibold text-[#0e0a34]">
+                        <p className="text-sm font-semibold text-[#13182b]">
                           {rev.patientName}
                         </p>
-                        <p className="text-[11px] font-medium text-[#b24c14]">
+                        <p className="text-[11px] font-medium text-[#a8481c]">
                           {rev.source}
                         </p>
                       </div>
                     </div>
                   </div>
 
-                  <div className="mt-4 flex items-center gap-1 text-[#ec7438]" aria-label={`${rev.rating} out of 5 stars`}>
+                  <div className="mt-4 flex items-center gap-1 text-[#c85c29]" aria-label={`${rev.rating} out of 5 stars`}>
                     {Array.from({ length: rev.rating }).map((_, starIdx) => (
                       <Star key={starIdx} className="h-4 w-4 fill-current" />
                     ))}
                   </div>
 
-                  <p className="mt-3 text-sm leading-relaxed text-[#4e4c6c]">
+                  <p className="mt-3 text-sm leading-relaxed text-[#4e566e]">
                     &ldquo;{rev.text}&rdquo;
                   </p>
                 </div>
 
-                <div className="mt-5 flex items-center justify-between border-t border-[#f1f1f9] pt-3 text-xs text-[#4e4c6c]">
+                <div className="mt-5 flex items-center justify-between border-t border-[#eef0f6] pt-3 text-xs text-[#4e566e]">
                   <span>{rev.date}</span>
                   <span>
                     {index + 1} / {total}
@@ -104,22 +96,22 @@ export function PatientStories({ data }: { data: ReviewsData }) {
             <button
               type="button"
               onClick={() => move(-1)}
-              className="flex h-10 w-10 items-center justify-center rounded-full border border-white/25 bg-white text-[#0f0164] shadow-sm transition-transform hover:scale-105"
+              className="flex h-10 w-10 items-center justify-center rounded-full border border-white/25 bg-white text-[#162044] transition-colors duration-150 hover:bg-[#f6f7fb] active:scale-[0.97]"
               aria-label="Previous patient story"
             >
               <ChevronLeft className="h-5 w-5" />
             </button>
 
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#e2e2f0] bg-white px-4 py-2 text-xs font-semibold text-[#0e0a34]">
-              <Star className="h-3.5 w-3.5 fill-[#ec7438] text-[#ec7438]" />
+            <div className="inline-flex items-center gap-2 rounded-full border border-[#e2e6f0] bg-white px-4 py-2 text-xs font-semibold text-[#13182b]">
+              <Star className="h-3.5 w-3.5 fill-[#c85c29] text-[#c85c29]" />
               <span>{data.summaryRating}</span>
-              <span className="text-[#4e4c6c]">· {total} Sample Stories</span>
+              <span className="text-[#4e566e]">· {total} Patient Stories</span>
             </div>
 
             <button
               type="button"
               onClick={() => move(1)}
-              className="flex h-10 w-10 items-center justify-center rounded-full border border-white/25 bg-white text-[#0f0164] shadow-sm transition-transform hover:scale-105"
+              className="flex h-10 w-10 items-center justify-center rounded-full border border-white/25 bg-white text-[#162044] transition-colors duration-150 hover:bg-[#f6f7fb] active:scale-[0.97]"
               aria-label="Next patient story"
             >
               <ChevronRight className="h-5 w-5" />

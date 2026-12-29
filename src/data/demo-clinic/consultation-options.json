@@ -9,16 +9,16 @@
       "priceDisplay": "₹700",
       "priceAmount": 700,
       "duration": "20–30 min",
-      "location": "Mehta Clinic (Baner) or Aundh Polyclinic",
-      "operatingHours": "Mon–Sat · 10:00 am – 8:30 pm (by location)",
-      "description": "Face-to-face clinical consultation with detailed medical history, physical examination, investigation review, and a written management plan.",
+      "location": "Baner & Aundh Clinics",
+      "operatingHours": "Mon–Sat · 10 am – 8:30 pm",
+      "description": "Face-to-face clinical assessment, physical examination, report review, and treatment plan.",
       "included": [
-        "Comprehensive physical examination & vitals review",
-        "Review of existing lab reports & prescriptions",
-        "Clear written diagnosis and medication plan",
-        "Complimentary short follow-up review within 7 days (same episode)"
+        "Full physical exam & vitals check",
+        "Lab report & prescription review",
+        "Clear written medication plan",
+        "Free 7-day follow-up (same issue)"
       ],
-      "followUpInfo": "One complimentary report review or follow-up check within 7 days of initial OPD visit.",
+      "followUpInfo": "Complimentary 7-day review for the same episode.",
       "ctaLabel": "Book This Consultation",
       "ctaType": "book",
       "bookingMessage": "Hello, I would like to book an In-Person OPD Consultation (₹700 - Demo) with Dr. Aarav Mehta."
@@ -33,41 +33,40 @@
       "duration": "15–20 min",
       "location": "Secure Video / Audio Call",
       "operatingHours": "Mon–Sat · Scheduled Slots",
-      "description": "Remote physician consultation from home for follow-up care, chronic condition check-ins, blood test interpretation, and second opinions.",
+      "description": "Remote physician review from home for follow-ups, chronic care check-ins, and reports.",
       "included": [
-        "Scheduled 1-on-1 video or phone consultation",
-        "Digital prescription shared via WhatsApp / Email",
-        "Lab report & imaging summary interpretation",
-        "3-day clarification follow-up on the same prescription"
+        "1-on-1 scheduled video or phone call",
+        "Digital prescription via WhatsApp",
+        "Blood test & scan interpretation",
+        "3-day prescription clarification"
       ],
-      "followUpInfo": "Includes digital prescription and 3-day message clarification for prescribed medicines.",
+      "followUpInfo": "Includes digital Rx & 3-day message clarification.",
       "ctaLabel": "Book This Consultation",
       "ctaType": "book",
       "bookingMessage": "Hello, I would like to request an Online Video Consultation (₹1,000 - Demo) with Dr. Aarav Mehta."
     },
     {
       "id": "home-visit",
-      "name": "Home Visit & Urgent Assessment",
+      "name": "Home Visit & Assessment",
       "badge": "Selective Coverage",
       "isPopular": false,
-      "priceDisplay": "Enquire for Fee",
+      "priceDisplay": "Enquire",
       "priceAmount": null,
-      "duration": "30–45 min (subject to slot)",
-      "location": "Baner, Balewadi, Aundh & Pashan (Pune)",
-      "operatingHours": "By prior confirmation · Non-critical home care",
-      "description": "Doctor home visits for elderly, mobility-restricted, or recovering patients who cannot travel to the clinic. Charges depend on distance and clinical timing.",
+      "duration": "30–45 min",
+      "location": "Baner, Balewadi, Aundh, Pashan",
+      "operatingHours": "Prior confirmation · Non-critical",
+      "description": "Doctor home visits for elderly or mobility-restricted patients; fee depends on distance & timing.",
       "included": [
-        "In-home clinical assessment & vitals examination",
-        "Medication reconciliation for elderly patients",
-        "Coordinated home sample collection guidance",
-        "Transparent fee confirmed before visit dispatch"
+        "In-home clinical & vitals exam",
+        "Elderly medication audit",
+        "Home sample collection guidance",
+        "Fee confirmed upfront on WhatsApp"
       ],
-      "followUpInfo": "Fee varies by distance and time of visit; confirmed upfront via WhatsApp before scheduling.",
-      "emergencyNote": "For chest pain, severe breathlessness, stroke symptoms, or life-threatening emergencies, call 108 / 112 or visit the nearest hospital emergency department immediately.",
+      "followUpInfo": "Not for emergencies — call 108 / 112 for urgent care.",
+      "emergencyNote": "For chest pain or severe distress, call 108 / 112 immediately.",
       "ctaLabel": "Enquire on WhatsApp",
       "ctaType": "whatsapp",
       "bookingMessage": "Hello, I would like to enquire about Home Visit availability and charges in Pune with Dr. Aarav Mehta."
     }
   ]
 }
-

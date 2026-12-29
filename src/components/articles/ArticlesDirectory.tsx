@@ -32,8 +32,8 @@ export function ArticlesDirectory({ articles }: { articles: HealthArticle[] }) {
             onClick={() => setCategory(cat)}
             className={`rounded-full border px-4 py-1.5 text-xs font-semibold transition-colors ${
               category === cat
-                ? "border-[#0f0164] bg-[#0f0164] text-white"
-                : "border-[#e2e2f0] bg-white text-[#4e4c6c] hover:text-[#0e0a34]"
+                ? "border-[#162044] bg-[#162044] text-white"
+                : "border-[#e2e6f0] bg-white text-[#4e566e] hover:text-[#13182b]"
             }`}
           >
             {cat}
@@ -45,9 +45,9 @@ export function ArticlesDirectory({ articles }: { articles: HealthArticle[] }) {
         {filtered.map((art) => (
           <article
             key={art.id}
-            className="flex flex-col overflow-hidden rounded-[14px] border border-[#e2e2f0] bg-white shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md"
+            className="flex flex-col overflow-hidden rounded-[14px] border border-[#e2e6f0] bg-white shadow-sm transition-shadow duration-200 hover:border-[#162044]/30 hover:shadow-md"
           >
-            <Link href={`/articles/${art.slug}`} className="relative aspect-[16/9] block bg-[#0f0164]">
+            <Link href={`/articles/${art.slug}`} className="relative aspect-[16/9] block bg-[#162044]">
               <Image
                 src={art.image}
                 alt={art.title}
@@ -58,26 +58,26 @@ export function ArticlesDirectory({ articles }: { articles: HealthArticle[] }) {
 
             <div className="flex flex-1 flex-col justify-between p-5">
               <div>
-                <div className="flex items-center justify-between text-xs text-[#4e4c6c]">
-                  <span className="font-semibold text-[#b24c14]">{art.category}</span>
+                <div className="flex items-center justify-between text-xs text-[#4e566e]">
+                  <span className="font-semibold text-[#a8481c]">{art.category}</span>
                   <span className="inline-flex items-center gap-1">
                     <Clock className="h-3.5 w-3.5" />
                     {art.readTime}
                   </span>
                 </div>
-                <h2 className="font-display mt-2 text-xl font-medium text-[#0e0a34] leading-snug">
-                  <Link href={`/articles/${art.slug}`} className="hover:text-[#0f0164]">
+                <h2 className="font-display mt-2 text-xl font-medium text-[#13182b] leading-snug">
+                  <Link href={`/articles/${art.slug}`} className="hover:text-[#162044]">
                     {art.title}
                   </Link>
                 </h2>
-                <p className="mt-2 text-sm text-[#4e4c6c]">{art.excerpt}</p>
+                <p className="mt-2 text-sm text-[#4e566e]">{art.excerpt}</p>
               </div>
 
-              <div className="mt-4 flex items-center justify-between border-t border-[#f1f1f9] pt-3 text-xs">
-                <span className="text-[#4e4c6c]">{art.publishedDate}</span>
+              <div className="mt-4 flex items-center justify-between border-t border-[#eef0f6] pt-3 text-xs">
+                <span className="text-[#4e566e]">{art.publishedDate}</span>
                 <Link
                   href={`/articles/${art.slug}`}
-                  className="inline-flex items-center gap-1 font-semibold text-[#0f0164] hover:text-[#2a1c9a]"
+                  className="inline-flex items-center gap-1 font-semibold text-[#162044] hover:text-[#24346b]"
                 >
                   <span>Read Article</span>
                   <ArrowRight className="h-3.5 w-3.5" />

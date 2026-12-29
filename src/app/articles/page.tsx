@@ -14,9 +14,9 @@ export default function ArticlesPage() {
   return (
     <>
       <PageHeroBanner
-        eyebrow="PATIENT EDUCATION"
+        eyebrow="Patient education"
         title="Health Articles & Guides"
-        subtitle="Clear, practical medical explanations written for adults and families — demo educational library."
+        subtitle="Clear, practical medical explanations written for adults and families."
         breadcrumbLabel="Health Articles"
       />
 

@@ -29,7 +29,7 @@ export function PageHeroBanner({
         <h1 className="font-display mx-auto max-w-3xl text-3xl font-medium tracking-tight text-white sm:text-5xl">
           {title}
         </h1>
-        <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-[#ecebfa]/90 sm:text-lg">
+        <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-[#eaedf7]/90 sm:text-lg">
           {subtitle}
         </p>
       </div>

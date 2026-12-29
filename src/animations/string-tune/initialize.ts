@@ -17,6 +17,10 @@ export function initializeStringTune(): StringTune | null {
   const tune = StringTune.getInstance();
 
   if (!started) {
+    // Use native browser scroll ("default") instead of StringTune's damped "smooth" wheel override
+    // so desktop scrolling stays immediate; [] brackets keep progress/parallax active in all modes.
+    tune.scrollDesktopMode = "default";
+    tune.scrollMobileMode = "default";
     tune.setupSettings({ ...stringTuneSettings });
     tune.use(StringProgress);
     tune.use(StringLazy);
